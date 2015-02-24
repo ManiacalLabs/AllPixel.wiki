@@ -13,9 +13,9 @@ This capacitor sits over the strip Power and Ground lines and helps smooth out t
 These resistors add a measure of current protection to the Data and Clock lines on the LEDs. As with the capacitor, some strips require one or both of these resistors to be installed to ensure correct and reliable use.
 
 ### 1N5817 Schottky Diode (a.k.a the USB power diode)
-Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off your PC or laptop without the need for an external power supply.
-**Caution:** Do not connect an external power supply to the barrel jack or elsewhere on the LED strip if using the USB diode.
-**Caution:** This feature is intended to allow for a few hundred milliamps of current (PC USB ports typically supply up to 500mA TOTAL). 
+Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off your PC or laptop without the need for an external power supply.  
+**Caution:** Do not connect an external power supply to the barrel jack or elsewhere on the LED strip if using the USB diode.  
+**Caution:** This feature is intended to allow for a few hundred milliamps of current (PC USB ports typically supply up to 500mA TOTAL).   
 **Note:** It is strongly recommended to limit the maximum LED brightness in software to decrease the total current draw when using the USB power diode.
 
 ### 4-pin 0.1" male header
