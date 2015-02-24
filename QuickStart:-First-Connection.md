@@ -8,4 +8,4 @@ Next, plug in the AllPixel and wait for it to load the new device driver install
 
 If you are running Windows XP or 7 then great: the driver install is easy. When it prompts for the driver, click 'Browse my computer for driver software' and then select the downloaded INF file and wait for the installer to complete.
 
-If you are running Windows 8 or 8.1 things are a bit more complicated. Follow the [tutorial here](http://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/) to disable driver signing and choose the file downloaded INF file when prompted. 
+If you are running Windows 8 or 8.1 things are a bit more complicated since Windows 8 will not let you install unsigned drivers without jumping through a few hoops.
