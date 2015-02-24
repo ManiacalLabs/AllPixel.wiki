@@ -20,6 +20,6 @@ Launch the Device Manager via Start > Run > type "devmgmt.msc" and hit enter.
 
 Scroll down to "Ports (COM & LPT)" and expand it and you should see a device called "AVR USB Serial" like below:
 
-[[img/WinDevice.png]]
+[[img/WinDevice.PNG]]
 
 
