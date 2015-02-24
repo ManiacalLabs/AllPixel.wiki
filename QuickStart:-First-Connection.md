@@ -1,6 +1,6 @@
 The AllPixel uses a USB Serial connection to communicate with your computer and should automatically be recognized on Linux and Mac OS systems but will take a little extra work on Windows. If you are using Windows continue to the next section, otherwise jump to the end.
 
-# Windows Driver Install
+### Windows Driver Install
 
 First download the [Windows INF file](https://raw.githubusercontent.com/ManiacalLabs/AllPixel/master/drivers/GenericSerialUSB.inf).
 
