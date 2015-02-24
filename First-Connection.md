@@ -4,6 +4,8 @@ The AllPixel uses a USB Serial connection to communicate with your computer and 
 
 First download the [Windows INF file](https://raw.githubusercontent.com/ManiacalLabs/AllPixel/master/drivers/GenericSerialUSB.inf).
 
+If you are running Windows XP or 7 continue below. But if you are running Windows 8 or 8.1 follow the [[Windows 8.1 Driver Install|Windows 8 driver instructions]] then return here and complete the below steps.
+
 Next, plug in the AllPixel and wait for it to load the new device driver installer.
 
 If you are running Windows XP or 7 then great: the driver install is easy. When it prompts for the driver, click 'Browse my computer for driver software' and then select the downloaded INF file and wait for the installer to complete.
