@@ -10,7 +10,8 @@ The screw terminal block can be installed to enable quick connection and removal
 This capacitor sits over the strip Power and Ground lines and helps smooth out the power for the LEDs. Some strips are more sensitive to power rail conditions and recommend such a capacitor be installed for reliable use. Regardless of the strip type, there isn't any harm in installing this capacitor.
 
 ### 2x 300 Ohm 1/8W DATA and CLOCK resistors (R6 and R7)
-These resistors add a measure of current protection to the Data and Clock lines on the LEDs. As with the capacitor, some strips require one or both of these resistors to be installed to ensure correct and reliable use.
+These resistors add a measure of current protection to the Data and Clock lines on the LEDs. As with the capacitor, some strips require one or both of these resistors to be installed to ensure correct and reliable use.  
+**Note:** If you choose not to use one or both resistors, you must **short the solder pads at R6 and R7** to allow any connected strips to function.
 
 ### 1N5817 Schottky Diode (a.k.a the USB power diode)
 Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off your PC or laptop without the need for an external power supply.  
