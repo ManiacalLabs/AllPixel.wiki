@@ -10,3 +10,16 @@ Next, plug in the AllPixel and wait for it to load the new device driver install
 
 When it prompts for the driver, click 'Browse my computer for driver software' and then select the downloaded INF file and wait for the installer to complete.
 
+### Checking Device Connection
+
+Now that the device is plugged in and driver installed if running Windows, let's check if it can be seen on the system.
+
+#### Windows
+
+Launch the Device Manager via Start > Run > type "devmgmt.msc" and hit enter.
+
+Scroll down to "Ports (COM & LPT)" and expand it and you should see a device called "AVR USB Serial" like below:
+
+[[img/WindowsDevice.png]]
+
+
