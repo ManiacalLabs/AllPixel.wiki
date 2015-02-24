@@ -15,7 +15,7 @@ These resistors add a measure of current protection to the Data and Clock lines 
 
 ### 1N5817 Schottky Diode (a.k.a the USB power diode)
 Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off your PC or laptop without the need for an external power supply.  
-**Caution:** Do not connect an external power supply to the barrel jack or elsewhere on the LED strip if using the USB diode.  
+**Caution:** Do not connect an external power supply to the barrel jack or elsewhere on the LED strip if using the USB power diode.  
 **Caution:** This feature is intended to allow for a few hundred milliamps of current (PC USB ports typically supply up to 500mA TOTAL).   
 **Note:** It is strongly recommended to limit the maximum LED brightness in software to decrease the total current draw when using the USB power diode.
 
