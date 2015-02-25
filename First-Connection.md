@@ -53,3 +53,4 @@ You should see something like the following:
 
 The exact name may be different depending on any other installed devices or the OS version.
 
+Now that the AllPixel is connected, continue on to [[Getting Started with BiblioPixel]].
