@@ -6,7 +6,7 @@ First download the [Windows INF file](https://raw.githubusercontent.com/Maniacal
 
 If you are running Windows XP or 7 continue below. But if you are running Windows 8 or 8.1 follow the [[Windows 8 driver instructions|Windows 8.1 Driver Install]] then return here and complete the steps below.
 
-Next, plug in the AllPixel and wait for it to load the new device driver installer.
+Next, plug in the AllPixel and wait for it to load the new device driver installer. Note that it is possible that you already had a generic USB Serial driver installed, for example from the Teensy series of devices which install a driver not specific to their device.
 
 When it prompts for the driver, click 'Browse my computer for driver software' and then select the downloaded INF file and wait for the installer to complete.
 
@@ -22,4 +22,34 @@ Scroll down to "Ports (COM & LPT)" and expand it and you should see a device cal
 
 [[img/WinDevice.PNG]]
 
+If, as stated above, you already had another generic USB Serial driver installed, it may have another name such as "Teensy USB Serial".
+
+#### Mac OS
+
+Launch the command line and run the following command:
+
+```
+ls /dev/tty.usb*
+```
+
+You should see something like the following:
+
+[[img/MacDevice.png]]
+
+The exact name may be different depending on any other installed devices or the OS version.
+
+
+#### Linux
+
+Launch the command line and run the following command:
+
+```
+ls /dev/tty.ACM*
+```
+
+You should see something like the following:
+
+[[img/LinuxDevice.png]]
+
+The exact name may be different depending on any other installed devices or the OS version.
 
