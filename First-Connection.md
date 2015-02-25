@@ -12,7 +12,7 @@ When it prompts for the driver, click 'Browse my computer for driver software' a
 
 ### Checking Device Connection
 
-Now that the device is plugged in and driver installed if running Windows, let's check if it can be seen on the system.
+Now that the device is plugged in and driver installed if running Windows, let's check if it can be seen on the system. If you have multiple other USB Serial devices on your system, following the below instructions and then unplugging the AllPixel and running them again can be helpful at narrowing down which device name is the AllPixel. Fortunately, BiblioPixel and the [DriverSerial](https://github.com/ManiacalLabs/BiblioPixel/wiki/DriverSerial) class can automatically detect the device on most systems.
 
 #### Windows
 
