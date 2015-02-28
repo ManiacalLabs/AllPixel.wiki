@@ -6,4 +6,8 @@
 * [[Connecting the LEDs]]
 
 ##### BiblioPixel Intro
+* [[Library Install and Strip Example]]
+* [[Matrix Example]]
+* [[Basic Animations]]
+* [[Advanced - Multiple AllPixels]]
 
