@@ -1,4 +1,5 @@
-**YOU MUST INSTALL R6 & R7 OR JUMP THOSE PADS FOR IT TO WORK!!**
+**YOU MUST INSTALL R6 & R7 OR JUMP THOSE PADS FOR IT TO WORK!!** 
+[[LINK TO POWER|Installing-Optional-Components#21mm-dc-barrel-jack]]
 
 ### 2.1mm DC Barrel Jack
 The barrel jack allows for easy connection of an external LED power supply (note that this connection will not power the AllPixel itself). The AllPixel is designed to safely handle **up to 5A** on this connection. See later sections for tips on powering longer runs of LEDs with higher maximum current draws. 
