@@ -1,26 +1,6 @@
 **First: Follow the BiblioPixel [installation instructions](https://github.com/ManiacalLabs/BiblioPixel/wiki/Installation).**
 
-The AllPixel has been designed in conjunction with [BiblioPixel](https://github.com/ManiacalLabs/BiblioPixel), allowing it to be controlled from anything that supports Python and USB Serial. Testing the AllPixel for the first time is easy. Be sure to change your LED type on line 4. Available types are:
-
-```python
-class LEDTYPE:
-    GENERIC = 0 #Use if the serial device only supports one chipset
-    LPD8806 = 1
-    WS2801  = 2
-    #These are all the same
-    WS2811 = 3
-    WS2812 = 3
-    WS2812B = 3
-    NEOPIXEL = 3
-    #400khz variant of above
-    WS2811_400 = 4
-
-    TM1809 = 5
-    TM1804 = 5
-    TM1803 = 6
-    UCS1903 = 7
-    SM16716 = 8
-```
+The AllPixel has been designed in conjunction with [BiblioPixel](https://github.com/ManiacalLabs/BiblioPixel), allowing it to be controlled from anything that supports Python and USB Serial. Testing the AllPixel for the first time is easy. Be sure to change your LED type on line 4. Available types are: LPD8806, WS2801 , WS2811, WS2812, WS2812B, NEOPIXEL, WS2811_400, TM1809, TM1804, TM1803, UCS1903, and SM16716.
 
 Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/BiblioPixel/examples/AllPixelStripTest.py).
 ```python
