@@ -1,6 +1,6 @@
 **First: Follow the BiblioPixel [installation instructions](https://github.com/ManiacalLabs/BiblioPixel/wiki/Installation).**
 
-The AllPixel has been designed in conjunction with [BiblioPixel](https://github.com/ManiacalLabs/BiblioPixel), allowing it to be controlled from anything that supports Python and USB Serial. Testing the AllPixel for the first time is easy:
+The AllPixel has been designed in conjunction with [BiblioPixel](https://github.com/ManiacalLabs/BiblioPixel), allowing it to be controlled from anything that supports Python and USB Serial. Testing the AllPixel for the first time is easy (download the code [[here|examples/AllPixelStripTest.py]]). Be sure to change your LED type on line 4.
 
 ```python
 #Load driver for your hardware, visualizer just for example
