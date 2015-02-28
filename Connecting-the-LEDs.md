@@ -1,0 +1,1 @@
+Explain LED types supported and their capabilities.
