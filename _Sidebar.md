@@ -1,4 +1,4 @@
-##### [[Hardware Intro]]
+##### Hardware Intro
 * [[Unboxing]]
 * [[Installing Optional Components]]
 * [[First Connection to Computer]]
