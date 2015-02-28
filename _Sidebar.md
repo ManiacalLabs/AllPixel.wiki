@@ -1,4 +1,5 @@
 ##### Hardware Intro
+[[Power!|Installing-Optional-Components#21mm-dc-barrel-jack]]
 * [[Unboxing]]
 * [[Installing Optional Components]]
 * [[First Connection to Computer]]
