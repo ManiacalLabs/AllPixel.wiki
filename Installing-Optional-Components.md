@@ -2,8 +2,8 @@
 [[LINK TO POWER|Installing-Optional-Components#21mm-dc-barrel-jack]]
 
 ### 2x 300 Ohm 1/8W DATA and CLOCK resistors (R6 and R7)
-These resistors add a measure of current protection to the Data and Clock lines on the LEDs. As with the capacitor, some strips require one or both of these resistors to be installed to ensure correct and reliable use.  
-**Note:** If you choose not to use one or both resistors, you must **short the solder pads at R6 and R7** to allow any connected strips to function.
+These resistors add a measure of current protection to the Data and Clock lines on the LEDs. Some strips require one or both of these resistors to be installed to ensure correct and reliable use.
+**NOTE:** You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs.
 
 ### 2.1mm DC Barrel Jack
 The barrel jack allows for easy connection of an external LED power supply (note that this connection will not power the AllPixel itself). The AllPixel is designed to safely handle **up to 5A** on this connection. See later sections for tips on powering longer runs of LEDs with higher maximum current draws. 
