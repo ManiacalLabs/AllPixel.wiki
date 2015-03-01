@@ -6,7 +6,7 @@ These resistors add a measure of current protection to the Data and Clock lines 
 **NOTE:** You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs.
 
 ### 2.1mm DC Barrel Jack
-The barrel jack allows for easy connection of an external LED power supply (note that this connection will not power the AllPixel itself). The AllPixel is designed to safely handle **up to 5A** on this connection. See later sections for tips on powering longer runs of LEDs with higher maximum current draws. 
+The barrel jack allows for easy connection of an external LED power supply. The AllPixel is designed to safely handle **up to 5A** on this connection. Note that his connection will only power the LEDs and a USB connection is required to power and communicate with the AllPixel.
 
 ### 4-pin Screw Terminal Block
 The screw terminal block can be installed to enable quick connection and removal of LED strips.
