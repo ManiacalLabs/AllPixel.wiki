@@ -1,5 +1,7 @@
 **First: Follow the BiblioPixel [installation instructions](https://github.com/ManiacalLabs/BiblioPixel/wiki/Installation).**
 
+**NOTE! You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPisel to function.**
+
 The AllPixel has been designed in conjunction with [BiblioPixel](https://github.com/ManiacalLabs/BiblioPixel), allowing it to be controlled from anything that supports Python and USB Serial. Testing the AllPixel for the first time is easy. Be sure to change your LED type on line 4. Available types are: LPD8806, WS2801 , WS2811, WS2812, WS2812B, NEOPIXEL, APA104, WS2811_400, TM1809, TM1804, TM1803, UCS1903, SM16716, APA102, LPD1886, and P9813.
 
 Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/BiblioPixel/examples/AllPixelStripTest.py) (right-click and save as).
