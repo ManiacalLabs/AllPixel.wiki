@@ -1,1 +1,1 @@
-&#9754; [[Unboxing]]    |    [[Installing Optional Components]] &#9755;
+&#9754; [[Unboxing]]    |    [[First Connection to Computer]] &#9755;
