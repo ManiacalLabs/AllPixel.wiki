@@ -25,3 +25,5 @@ Installing this diode allows for **very small runs** of LEDs to be powered direc
 
 ### 4-pin 0.1" male header
 This header can be soldered in place of the 4-pin screw terminal to allow the AllPixel to be used on a breadboard. 
+
+&#9754; [[Unboxing]]    |    [[First Connection to Computer]] &#9755;
