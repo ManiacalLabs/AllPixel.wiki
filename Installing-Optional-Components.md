@@ -1,4 +1,4 @@
-**NOTE! You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPisel to function.** 
+**NOTE! You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs!** 
 [[LINK TO POWER|Installing-Optional-Components#21mm-dc-barrel-jack]]
 
 ### 2x 300 Ohm 1/8W DATA and CLOCK resistors (R6 and R7)
