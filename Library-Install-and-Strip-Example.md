@@ -43,6 +43,8 @@ except KeyboardInterrupt:
 	led.update()
 ```
 
+**[Dan] Need to mention that the device will reset?
+
 It should display something like this:
  
 [[https://raw.githubusercontent.com/wiki/ManiacalLabs/BiblioPixel/img/strip_channel.gif]]
