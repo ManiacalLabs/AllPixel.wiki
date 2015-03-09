@@ -53,7 +53,8 @@ Since you are changing the type and number of LEDs that the AllPixel is controll
 
 ```
 INFO - serial_driver - Using COM Port: COM5, Device ID: 0
-INFO - serial_driver - Reconfigure and reboot needed, waiting for controllerINFO - serial_driver - Reconfigure success!
+INFO - serial_driver - Reconfigure and reboot needed, waiting for controller
+INFO - serial_driver - Reconfigure success!
 ```
 
 It should display something like this:
