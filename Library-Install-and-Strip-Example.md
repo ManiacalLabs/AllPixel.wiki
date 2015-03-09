@@ -30,7 +30,7 @@ bibliopixel.log.setLogLevel(bibliopixel.log.DEBUG)
 #Load driver for the AllPixel
 from bibliopixel.drivers.serial_driver import *
 #set number of pixels & LED type here 
-driver = DriverSerial(num = 12, type = LEDTYPE.WS2812B)
+driver = DriverSerial(num = 10, type = LEDTYPE.WS2812B)
 
 #load the LEDStrip class
 from bibliopixel.led import *
@@ -61,6 +61,7 @@ It should display something like this:
  
 [[https://raw.githubusercontent.com/wiki/ManiacalLabs/BiblioPixel/img/strip_channel.gif]]
 
+No matter how many LEDs you configured above, you will only see the first 10 light up in this case because that is all this test animation controls.
 
 If the RGB ordering is correct, the pattern should start with 1 red led, 2 green leds, and 3 blue leds. If you see different colors, the count of each color tells you what the position for that color in the channel order. So, for example, if you see 1 Blue, and 2 Red, and 3 Green leds then the channel order should be BRG (Blue, Red, Green) and the driver should be configured as such:
 
