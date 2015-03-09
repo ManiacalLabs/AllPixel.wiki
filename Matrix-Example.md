@@ -4,7 +4,8 @@ First, to be clear, the AllPixel will not control "true" LED matrices where each
 
 < picture of LED Strip matrix here >
 
-Let's start with something simple. Download this code [here].(https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelMatrixTest.py) (right-click and save as).
+Let's start with something simple. Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelMatrixTest.py) (right-click and save as).
+
 ```python
 import bibliopixel
 #causes frame timing information to be output
@@ -36,3 +37,6 @@ except KeyboardInterrupt:
     led.update()
 
 ```
+
+
+&#9754; [[Library Install and Strip Example]]    |    [[Basic Animations]] &#9755;
