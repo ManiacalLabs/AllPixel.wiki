@@ -21,12 +21,16 @@ The AllPixel has been designed in conjunction with [BiblioPixel](https://github.
 * LPD1886
 * P9813
 
-Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/BiblioPixel/examples/AllPixelStripTest.py) (right-click and save as).
+Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelStripTest.py) (right-click and save as).
 ```python
-#Load driver for your hardware, visualizer just for example
+import bibliopixel
+#causes frame timing information to be output
+bibliopixel.log.setLogLevel(bibliopixel.log.DEBUG)
+
+#Load driver for the AllPixel
 from bibliopixel.drivers.serial_driver import *
-#set your LED type here
-driver = DriverSerial(num = 10, type = LEDTYPE.LPD8806)
+#set number of pixels & LED type here 
+driver = DriverSerial(num = 12, type = LEDTYPE.WS2812B)
 
 #load the LEDStrip class
 from bibliopixel.led import *
@@ -37,13 +41,20 @@ from bibliopixel.animation import StripChannelTest
 anim = StripChannelTest(led)
 
 try:
-	anim.run()
+	#run the animation
+    anim.run()
 except KeyboardInterrupt:
-	led.all_off()
-	led.update()
+	#Ctrl+C will exit the animation and turn the LEDs offs
+    led.all_off()
+    led.update()
 ```
 
-**[Dan] Need to mention that the device will reset?**
+Since you are changing the type and number of LEDs that the AllPixel is controlling, it will quickly reboot as it re-configures itself. You will see something like this:
+
+```
+INFO - serial_driver - Using COM Port: COM5, Device ID: 0
+INFO - serial_driver - Reconfigure and reboot needed, waiting for controllerINFO - serial_driver - Reconfigure success!
+```
 
 It should display something like this:
  
