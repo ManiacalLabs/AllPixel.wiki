@@ -67,3 +67,5 @@ If the RGB ordering is correct, the pattern should start with 1 red led, 2 green
 ```python
 driver = DriverSerial(num = 10, type = LEDTYPE.LPD8806, c_order = ChannelOrder.BRG)
 ```
+
+&#9754; [[Connecting the LEDs]]    |    [[Matrix Example]] &#9755;
