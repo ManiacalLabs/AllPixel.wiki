@@ -69,4 +69,6 @@ If the RGB ordering is correct, the pattern should start with 1 red led, 2 green
 driver = DriverSerial(num = 10, type = LEDTYPE.LPD8806, c_order = ChannelOrder.BRG)
 ```
 
+For more details on controlling strips of LEDs, check out the [LEDStrip documentation](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDStrip) on the [BiblioPixel Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki).
+
 &#9754; [[Connecting the LEDs]]    |    [[Matrix Example]] &#9755;
