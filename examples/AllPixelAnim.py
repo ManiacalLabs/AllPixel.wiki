@@ -8,12 +8,11 @@ from bibliopixel.animation import *
 class BasicAnimTest(BaseStripAnim):
     def __init__(self, led):
         super(BasicAnimTest, self).__init__(led)
-
         #do any initialization here
   
     def step(self, amt = 1):
     	for i in range(8*8):
-			led.set(i, colors.hue2rgb((i*4+self._step)%256))
+			self._led.set(i, colors.hue2rgb((i*4+self._step)%256))
         self._step += amt
 
 
