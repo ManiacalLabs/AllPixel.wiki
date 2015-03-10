@@ -4,7 +4,7 @@ First, to be clear, the AllPixel will not control "true" LED matrices where each
 
 < picture of LED Strip matrix here >
 
-Let's start with something simple. Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelMatrixTest.py) (right-click and save as).
+Let's start with something relatively simple. Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelMatrixTest.py) (right-click and save as).
 
 ```python
 import bibliopixel
