@@ -1,1 +1,22 @@
+Now for some really run stuff...
+
+The AllPixel has a limit of 700 pixels per board which is probably enough for most projects, but what if you need more? BiblioPixel can automatically take one, large, logical display and divide it up between multiple AllPixels. A basic example is below:
+
+```python
+from bibliopixel.led import *
+from bibliopixel.drivers.serial_driver import *
+import bibliopixel.colors as colors
+
+driverA = DriverSerial(LEDTYPE.LPD8806, 100, deviceID = 1)
+driverB = DriverSerial(LEDTYPE.LPD8806, 100, deviceID = 2)
+
+led = LEDStrip(200, [driverA, driverB])
+
+for i in range(200):
+   led.fill(colors.Red, 0, i)
+   led.update()
+```
+
+As you can see, instead of passing LEDStrip a single driver, you can give it multiple and the display will be split between the two separate drivers. There's a lot of options in how it can be configured which is better suited for the official [Multiple Driver BiblioPixel Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki/Multiple-Driver-Support)
+
 &#9754; [[Basic Animations]]
