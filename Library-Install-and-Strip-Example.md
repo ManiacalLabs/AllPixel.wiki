@@ -63,10 +63,10 @@ It should display something like this:
 
 No matter how many LEDs you configured above, you will only see the first 10 light up in this case because that is all this test animation controls.
 
-If the RGB ordering is correct, the pattern should start with 1 red led, 2 green leds, and 3 blue leds. If you see different colors, the count of each color tells you what the position for that color in the channel order. So, for example, if you see 1 Blue, and 2 Red, and 3 Green leds then the channel order should be BRG (Blue, Red, Green) and the driver should be configured as such:
+If the RGB ordering is correct, the pattern should start with 1 red led, 2 green leds, and 3 blue leds. If you see different colors, the count of each color tells you what the position for that color in the channel order. So, for example, if you see 2 Blue, and 1 Red, and 3 Green leds then the channel order should be RBG (Red, Blue, Green) and the driver should be configured as such:
 
 ```python
-driver = DriverSerial(num = 10, type = LEDTYPE.WS2812B, c_order = ChannelOrder.BRG)
+driver = DriverSerial(num = 10, type = LEDTYPE.WS2812B, c_order = ChannelOrder.RBG)
 ```
 
 For more details on controlling strips of LEDs, check out the [LEDStrip documentation](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDStrip) on the [BiblioPixel Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki).
