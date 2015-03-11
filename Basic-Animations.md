@@ -74,7 +74,7 @@ except KeyboardInterrupt:
 
 ```
 
-The above is basically the same as the previous strip example from above but wrapped into an easy to reuse animation class. As you can see, you can easily change the framerate of the animation with the run() method. Note that run() will no return unless max_steps or untilComplete are used and their conditions are satisfied. This is why the animation is wrapped in a *try* block so that hitting Ctrl+C will quit the animation and then turn off all of the LEDs.
+This is basically the same as the previous strip example from above but wrapped into an easy-to-reuse animation class. As you can see, you can easily change the framerate of the animation with the run() method. Note that run() will not return unless max_steps or untilComplete are used and their conditions are satisfied. This is why the animation is wrapped in a *try* block so that hitting Ctrl+C will quit the animation and then turn off all of the LEDs.
 
 Animations can be written for use with both LEDStrip and LEDMatrix and much more detailed information about writing your own is available over at the [BiblioPixel Animation Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki/Writing-an-Animation).
 
