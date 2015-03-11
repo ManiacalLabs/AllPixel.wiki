@@ -38,13 +38,13 @@ except KeyboardInterrupt:
 
 ```
 
-Be sure to set the number and type of LEDs on line 9, just like in [[Library Install and Strip Example]]. As you can see, DriverSerial just takes a single number of LEDs but is written as 8\*8 to make it a little more readable. LEDMatrix *can* take a width and height value if you matrix is not square, but by default it assumes as square and tries to set the width and height to the square root of the total number of pixels. It will throw a ValueError exception if this is not possible. 
+Be sure to set the number and type of LEDs on line 9, just like in [[Library Install and Strip Example]]. As you can see, DriverSerial just takes a single number of LEDs but is written as 8\*8 (8 rows by 8 columns) to make it a little more readable. LEDMatrix *can* take a width and height value if your matrix is not square, but by default it assumes a square and tries to set the width and height to the square root of the total number of pixels. It will throw a ValueError exception if this is not possible. 
 
 Once you run the animation, you should see something like this:
 
 [[img/0_noflip.gif]]
 
-...unless your matrix is not laid out the same as the BiblioPixel defaults. But that's OK! There are many configuration options. Check out the [Display Setup documentation](https://github.com/ManiacalLabs/BiblioPixel/wiki/Display-Setup) on the [BiblioPixel Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki).
+If your matrix is not laid out the same as the BiblioPixel defaults, that's OK! There are many configuration options. Check out the [Display Setup documentation](https://github.com/ManiacalLabs/BiblioPixel/wiki/Display-Setup) on the [BiblioPixel Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki).
 
 
 &#9754; [[Library Install and Strip Example]]    |    [[Basic Animations]] &#9755;
