@@ -19,9 +19,16 @@ Check that you have the following parts:
 
 **PIC OF POWERTAP**
 
--what it is and what you would use it for
--mention "Only Power the Output side"
+The PowerTap is a small board that allows for easy linking of LED strips/chains. There are input and output 4-pin screw terminals, along with a DC barrel jack for easy insertion of additional power and a 1000uF capacitor for power line noise control.
 
+Note that the ground, clock, and data pins are connected from input to output, but the +5V lines are not. The PowerTap will only output power to the "Output" screw terminal. This way, if you're using multiple different power supplies across a long run of LEDs, the power supplies are isolated such that small voltage differences won't cause potentially damaging interference (I.E. a slightly higher output supply won't try and "charge" a slightly lower output supply).
+
+Check that you have the following parts:
+
+* 1 - 2.1mm DC barrel jack
+* 1 - 4-pin 0.1" male header (for use on breadboards)
+* 2 - 4-pin screw terminal blocks (for easy LED hook-up)
+* 1 - 1000uF capacitor (recommended for some LED types, but can be installed regardless of LED type)
 
 # &#9763; WARNING: SCIENCE CONTENT!
 
