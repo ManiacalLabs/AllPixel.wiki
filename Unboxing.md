@@ -12,7 +12,7 @@ Check that you have the following parts:
 * 1 - 4-pin screw terminal block (for easy LED hook-up)
 * 1 - 1000uF capacitor (recommended for some LED types, but can be installed regardless of LED type)
 * 2 - 300 Ohm 1/8W DATA and CLOCK resistors (recommended for some LED types)
-* 1 - 1N5817 Schottky diode (for [[USB power mode|Installing-Optional-Components#1N5817 Schottky Diode (a.k.a the USB power diode)]])
+* 1 - 1N5817 Schottky diode (for [[USB power mode|Installing-Optional-Components#1n5817-schottky-diode-aka-the-usb-power-diode]])
 
 ### The PowerTap
 
