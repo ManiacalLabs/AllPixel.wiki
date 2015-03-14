@@ -7,6 +7,7 @@ The AllPixel provides easy USB control of all the major programmable LED strip t
  
 Check that you have the following parts:
 
+* 1 - USB cable
 * 1 - 2.1mm DC barrel jack
 * 1 - 4-pin 0.1" male header (for use on breadboards)
 * 1 - 4-pin screw terminal block (for easy LED hook-up)
