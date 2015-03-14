@@ -1,19 +1,30 @@
 First up, a little primer on the different types of LEDs:
 
-| Chipset | Wires | Color Bits | Data Rate | PWM Rate
+The AllPixel supports all the popular LED chipsets and a bunch of the not so popular ones. The most common ones you will see are:
+
+- *WS2812*: A cheap, 1-wire interface chipset, integrated directly into either and SMD5050 or 8-12mm through-hole LED. Typically cheapest option, but slow data and PWM rate. There are many variants that all use the same protocol:
+    - *Neopixel*: Adafruit's brand name for all of this type of LED
+    - *WS2812B*: The 4 pin variant of the SMD5050 package (which originally came with 6 pins as the WS2812).
+    - *WS2811*: Bare-IC variant typically used for Christmas style lights and 12V strips (3 RGB LEDs per IC)
+    - *WS2811 400kHz*: Original version of the chipset that runs at 400kHz unlike all newer versions that run at 800kHz. You *must* use LEDTYPE.WS2811_400 when using this variant. These are rare now.
+    - *APA104*: A knock-off by APA Corporation, related to the APA102 that uses the WS2812 protocol.
+- *APA102*: Our current favorite and New Kid on the Block. Chipset is integrated into an SMD5050 LED like the WS2812 but uses 2-wire interface instead and supports up to 24Mbps and a whopping 20kHz PWM rate. It is currently sold under the "DotStar" name by Adafruit.
+- *LPD8806*: 
+
+| Chipset | Data Wires | Color Bits | Data Rate | PWM Rate
 |---------|-----------|-------|------------|---------------|----------
-| LPD8806 | 4 | 7 | 1-20Mbps | 4kHz
-| WS2801 | 4 | 8 | 1Mbps | 2.5kHz 
-| WS2811 | 3 | 8 | 800kbps | 400Hz
-| WS2812B | 3 | 8 | 800kbps | 400Hz
-| APA102 | 4 | 8 | ~24Mbps | 20khz
-| TM1809 | 3 | 8 | 800kbps | 400Hz
-| TM1803 | 3 | 8 | 400kbps | 400Hz
-| TM1804 | 3 | 8 | 800kbps | 400Hz 
-| UCS1903 | 3 | 8 | 400kbps | unknown 
-| P9813 | 4 | 8 | 1-15Mbps | 4.5kHz
-| SM16716 | 4 | 8 | ? | ?  
-| LPD1886 | 3 | 12 | 16Mbps | 400Hz
+| LPD8806 | 2 | 7 | 1-20Mbps | 4kHz
+| WS2801 | 2 | 8 | 1Mbps | 2.5kHz 
+| WS2811 400kHz | 1 | 8 | 400kbps | 400Hz
+| WS2812 | 1 | 8 | 800kbps | 400Hz
+| APA102 | 2 | 8 | ~24Mbps | 20khz
+| TM1809 | 1 | 8 | 800kbps | 400Hz
+| TM1803 | 1 | 8 | 400kbps | 400Hz
+| TM1804 | 1 | 8 | 800kbps | 400Hz 
+| UCS1903 | 1 | 8 | 400kbps | unknown 
+| P9813 | 2 | 8 | 1-15Mbps | 4.5kHz
+| SM16716 | 2 | 8 | ? | ?  
+| LPD1886 | 1 | 12 | 16Mbps | 400Hz
 
 Chart of LED types, required connections (data/clock), and recommended optional hardware. Also include 'type = LEDTYPE.xxxxxx' for each for easy reference? Probably do this in excel and insert image into wiki.
 
