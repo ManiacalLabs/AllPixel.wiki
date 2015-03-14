@@ -3,10 +3,16 @@
 
 **PIC OF ALLPIXEL**
 
--what it is (very basic description. figure the user already knows, but someone just reading the guide might might need to be clued in). Mention on-board power connection.
--usb connection required, later sections explain hookup
--Win/Mac/Linux
--Mention the RasPi
+The AllPixel provides easy USB control of all the major programmable LED strip types. It is compatible with Linux (including the Raspberry Pi), Mac, and Windows platforms, and is capable of driving up to 680 LEDs at high frame rates. The kit comes with the AllPixel board with all surface-mount components pre-soldered. A handful of through-hole parts are included and can be installed based on the LED type you intend to use and how you want to connect the LEDs and external power. A USB cable is also included.
+ 
+Check that you have the following parts:
+
+1 - 2.1mm DC barrel jack
+1 - 4-pin 0.1" male header (for use on breadboards)
+1 - 4-pin screw terminal block (for easy LED hook-up)
+1 - 1000uF capacitor (recommended for some LED types, but can be installed regardless of LED type)
+2 - 300 Ohm 1/8W DATA and CLOCK resistors (recommended for some LED types)
+1 - 1N5817 Schottky diode (for USB power mode)
 
 
 ### The PowerTap
