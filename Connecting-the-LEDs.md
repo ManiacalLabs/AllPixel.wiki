@@ -12,20 +12,20 @@ The AllPixel supports all the popular LED chipsets and a bunch of the not so pop
 - **LPD8806**: Oldie but still a goody, this chipset is a 2 wire interface that can manage 20Mbps and high PWM rate. The downsides are that each IC controls 2 LEDs and it only has 7 bits per channel instead of 8 so it can only handle 1/8th as many colors.
 - **WS2801**: Mid-price, 2-wire interface with great 8-bit per channel color but only 1Mbps data rate and decent, 2.5kHz, PWM rate.
 
-| Chipset | Data Wires | Color Bits | Data Rate | PWM Rate
-|---------|-----------|-------|------------|---------------|----------
-| LPD8806 | 2 | 7 | 1-20Mbps | 4kHz
-| WS2801 | 2 | 8 | 1Mbps | 2.5kHz 
-| WS2811 400kHz | 1 | 8 | 400kbps | 400Hz
-| WS2812 | 1 | 8 | 800kbps | 400Hz
-| APA102 | 2 | 8 | ~24Mbps | 20khz
-| TM1809 | 1 | 8 | 800kbps | 400Hz
-| TM1803 | 1 | 8 | 400kbps | 400Hz
-| TM1804 | 1 | 8 | 800kbps | 400Hz 
-| UCS1903 | 1 | 8 | 400kbps | ?
-| P9813 | 2 | 8 | 1-15Mbps | 4.5kHz
-| SM16716 | 2 | 8 | ? | ?  
-| LPD1886 | 1 | 12 | 16Mbps | 400Hz
+| Chipset       | LEDTYPE | Data | Clock | Color Bits | Data Rate | PWM Rate
+|---------------|---------|------|-------|------------|-----------|----------
+| LPD8806       | LPD8806 | √    | √     | 7          | 1-20Mbps  | 4kHz
+| WS2801        | LPD8806 | √    | √     | 8          | 1Mbps     | 2.5kHz 
+| WS2811, WS2812, WS2812B       | WS2812  | √    | √     | 8          | 800kbps   | 400Hz
+| WS2811 400kHz | LPD8806 | √    | √     | 8          | 400kbps   | 400Hz
+| APA102        | LPD8806 | √    | √     | 8          | ~24Mbps   | 20khz
+| TM1809        | LPD8806 | √    | √     | 8          | 800kbps   | 400Hz
+| TM1803        | LPD8806 | √    | √     | 8          | 400kbps   | 400Hz
+| TM1804        | LPD8806 | √    | √     | 8          | 800kbps   | 400Hz 
+| UCS1903       | LPD8806 | √    | √     | 8          | 400kbps   | ?
+| P9813         | LPD8806 | √    | √     | 8          | 1-15Mbps  | 4.5kHz
+| SM16716       | LPD8806 | √    | √     | 8          | ?         | ?  
+| LPD1886       | LPD8806 | √    | √     | 12         | 16Mbps    | 400Hz
 
 Chart of LED types, required connections (data/clock), and recommended optional hardware. Also include 'type = LEDTYPE.xxxxxx' for each for easy reference? Probably do this in excel and insert image into wiki.
 
