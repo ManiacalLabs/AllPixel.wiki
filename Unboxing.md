@@ -14,7 +14,6 @@ Check that you have the following parts:
 2 - 300 Ohm 1/8W DATA and CLOCK resistors (recommended for some LED types)
 1 - 1N5817 Schottky diode (for USB power mode)
 
-
 ### The PowerTap
 
 **PIC OF POWERTAP**
