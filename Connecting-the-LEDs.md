@@ -30,4 +30,6 @@ Chart of LED types, required connections (data/clock), and recommended optional 
 
 Include close-up of board LED connector.
 
-Need to specify connection safety/best practices: disconnect power, observe proper ESD safety, etc. 
+Need to specify connection safety/best practices: disconnect power, observe proper ESD safety, etc.
+
+&#9754; [[First Connection to Computer]]    |    [[Library Install and Strip Example]] &#9755;
