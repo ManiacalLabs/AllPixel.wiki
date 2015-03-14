@@ -54,3 +54,5 @@ You should see something like the following:
 The exact name may be different depending on any other installed devices or the OS version.
 
 Now that the AllPixel is connected, continue on to [[Connecting the LEDs]].
+
+&#9754; [[Installing Optional Components]]    |    [[Connecting the LEDs]] &#9755;
