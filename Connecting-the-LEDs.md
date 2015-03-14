@@ -7,9 +7,10 @@ The AllPixel supports all the popular LED chipsets and a bunch of the not so pop
     - **WS2812B**: The 4 pin variant of the SMD5050 package (which originally came with 6 pins as the WS2812).
     - **WS2811**: Bare-IC variant typically used for Christmas style lights and 12V strips (3 RGB LEDs per IC)
     - **WS2811 400kHz**: Original version of the chipset that runs at 400kHz unlike all newer versions that run at 800kHz. You **must** use LEDTYPE.WS2811_400 when using this variant. These are rare now.
-    - **APA104**: A knock-off by APA Corporation, related to the APA102 that uses the WS2812 protocol.
-- **APA102**: Our current favorite and New Kid on the Block. Chipset is integrated into an SMD5050 LED like the WS2812 but uses 2-wire interface instead and supports up to 24Mbps and a whopping 20kHz PWM rate. It is currently sold under the "DotStar" name by Adafruit.
-- **LPD8806**: 
+    - **APA104**: A knock-off by APA Corporation, related to the APA102 but uses the WS2812 protocol.
+- **APA102**: Our current favorite and *New Kid on the Block*. Chipset is integrated into an SMD5050 LED like the WS2812 but uses 2-wire interface instead and supports up to 24Mbps and a whopping 20kHz PWM rate. It is currently sold under the "DotStar" name by Adafruit.
+- **LPD8806**: Oldie but still a goody, this chipset is a 2 wire interface that can manage 20Mbps and high PWM rate. The downsides are that each IC controls 2 LEDs and it only has 7 bits per channel instead of 8 so it can only handle 1/8th as many colors.
+- **WS2801**: Mid-price, 2-wire interface with great 8-bit per channel color but only 1Mbps data rate and decent, 2.5kHz, PWM rate.
 
 | Chipset | Data Wires | Color Bits | Data Rate | PWM Rate
 |---------|-----------|-------|------------|---------------|----------
@@ -21,7 +22,7 @@ The AllPixel supports all the popular LED chipsets and a bunch of the not so pop
 | TM1809 | 1 | 8 | 800kbps | 400Hz
 | TM1803 | 1 | 8 | 400kbps | 400Hz
 | TM1804 | 1 | 8 | 800kbps | 400Hz 
-| UCS1903 | 1 | 8 | 400kbps | unknown 
+| UCS1903 | 1 | 8 | 400kbps | ?
 | P9813 | 2 | 8 | 1-15Mbps | 4.5kHz
 | SM16716 | 2 | 8 | ? | ?  
 | LPD1886 | 1 | 12 | 16Mbps | 400Hz
