@@ -12,20 +12,20 @@ The AllPixel supports all the popular LED chipsets and a bunch of the not so pop
 - **LPD8806**: Oldie but still a goody, this chipset is a 2 wire interface that can manage 20Mbps and high PWM rate. The downsides are that each IC controls 2 LEDs and it only has 7 bits per channel instead of 8 so it can only handle 1/8th as many colors.
 - **WS2801**: Mid-price, 2-wire interface with great 8-bit per channel color but only 1Mbps data rate and decent, 2.5kHz, PWM rate.
 
-| Chipset                | LEDTYPE                  | Data | Clock | Color Bits | Data Rate | PWM Rate
-|------------------------|--------------------------|------|-------|------------|-----------|----------
-| LPD8806                |type = LEDTYPE.LPD8806    | √    | √     | 7          | 1-20Mbps  | 4kHz
-| WS2801                 |type = LEDTYPE.WS2801     | √    |       | 8          | 1Mbps     | 2.5kHz 
-| WS2812 <sup>†</sup>    |type = LEDTYPE.WS2812     | √    |       | 8          | 800kbps   | 400Hz
-| WS2811 400kHz          |type = LEDTYPE.WS2811_400 | √    |       | 8          | 400kbps   | 400Hz
-| APA102                 |type = LEDTYPE.APA102     | √    | √     | 8          | ~24Mbps   | 20khz
-| TM1809                 |type = LEDTYPE.TM1809     | √    |       | 8          | 800kbps   | 400Hz
-| TM1803                 |type = LEDTYPE.TM1803     | √    |       | 8          | 400kbps   | 400Hz
-| TM1804                 |type = LEDTYPE.TM1804     | √    |       | 8          | 800kbps   | 400Hz 
-| UCS1903                |type = LEDTYPE.UCS1903    | √    |       | 8          | 400kbps   | ?
-| P9813                  |type = LEDTYPE.P9813      | √    | √     | 8          | 1-15Mbps  | 4.5kHz
-| SM16716                |type = LEDTYPE.SM16716    | √    | √     | 8          | ?         | ?  
-| LPD1886                |type = LEDTYPE.LPD1886    | √    |       | 12         | 16Mbps    | 400Hz
+| Chipset            | type = LEDTYPE. | Data | Clock | Color Bits | Data Rate | PWM Rate
+|--------------------|-----------------|------|-------|------------|-----------|----------
+| LPD8806            | LPD8806         | √    | √     | 7          | 1-20Mbps  | 4kHz
+| WS2801             | WS2801          | √    |       | 8          | 1Mbps     | 2.5kHz 
+| WS2812 <sup>†</sup>| WS2812          | √    |       | 8          | 800kbps   | 400Hz
+| WS2811 400kHz      | WS2811_400      | √    |       | 8          | 400kbps   | 400Hz
+| APA102             | APA102          | √    | √     | 8          | ~24Mbps   | 20khz
+| TM1809             | TM1809          | √    |       | 8          | 800kbps   | 400Hz
+| TM1803             | TM1803          | √    |       | 8          | 400kbps   | 400Hz
+| TM1804             | TM1804          | √    |       | 8          | 800kbps   | 400Hz 
+| UCS1903            | UCS1903         | √    |       | 8          | 400kbps   | ?
+| P9813              | P9813           | √    | √     | 8          | 1-15Mbps  | 4.5kHz
+| SM16716            | SM16716         | √    | √     | 8          | ?         | ?  
+| LPD1886            | LPD1886         | √    |       | 12         | 16Mbps    | 400Hz
 
 † WS2812 is also known as NEOPIXEL, WS2812B, WS2811, APA104 but is *not* the same as WS2811 400kHz
 
