@@ -2,7 +2,7 @@ Now that you have LEDs working in one dimension, let's talk about two dimensions
 
 First, to be clear, the AllPixel will not control "true" LED matrices where each pixel actually does have a real (x,y) coordinate. Instead, BiblioPixel provides the ability to map (x,y) coordinates to the one-dimensional index of an LED strip. As far as the AllPixel is concerned, it's an LED strip like any other. But by informing BiblioPixel of how you have laid out the strip into a matrix, you can display two dimensional animations with ease. For example, the below matrices are all logically strips, even if their pixels are laid out in a matrix.
 
-< picture of LED Strip matrix here, maybe with some indicator showing the "path" of the strip >
+[[img/MatrixLayout.png]]
 
 Let's start with something relatively simple. Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelMatrixTest.py) (right-click and save as).
 
