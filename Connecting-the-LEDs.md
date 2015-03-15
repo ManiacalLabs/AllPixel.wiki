@@ -50,6 +50,7 @@ Second, if your display will be moving or you want to using it in a persistence 
 
 ## Power
 
+Most LEDs will require 5V
 
 
 &#9754; [[First Connection to Computer]]    |    [[Library Install and Strip Example]] &#9755;
