@@ -50,7 +50,14 @@ Second, if your display will be moving or you want to using it in a persistence 
 
 ## Power
 
-Most LEDs will require 5V and, in general, you can calculate the maximum current draw as 60mA per LED when lit up full white. But that is just a maximum that you should design for when choosing a power supply. In practice it's rare that the draw ever reaches that theoretical maximum.
+Most LEDs will require 5V and, in general, you can calculate the maximum current draw as 60mA per LED when lit up full white. But that is just a maximum that you should design for when choosing a power supply. In practice it's rare that the draw ever reaches that theoretical maximum, as the power draw heavily depends on what is currently being displayed. There are 3 main ways you can provide power to your display:
+
+- **USB**: For 5V strips, it is possible power a *small* amount of LEDs directly off of USB power. Depending on the animation, this could be as many as 60 pixels. To do so, you must install the [[USB Power Diode|Installing-Optional-Components#1n5817-schottky-diode-aka-the-usb-power-diode]]. This will allow you to source up to a little under 500mA (the AllPixel requires about 65mA itself). If you go over this limit, the built-in poly-fuse will automatically trip before any damage could be done to your computer. If this happens, just unplug the AllPixel and the fuse will reset within a few minutes. To help decrease the current draw when using this power method, we recommend decreasing the master brightness like so:
+
+```python
+led = LEDStrip(driver)
+led.setMasterBrightess(64) //set to 25% brightness (0-255 is valid)
+```
 
 
 &#9754; [[First Connection to Computer]]    |    [[Library Install and Strip Example]] &#9755;
