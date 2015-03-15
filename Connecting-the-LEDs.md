@@ -8,7 +8,7 @@ The AllPixel supports all the popular LED chipsets and a bunch of the not so pop
     - **WS2811**: Bare-IC variant typically used for Christmas style lights and 12V strips (3 RGB LEDs per IC)
     - **WS2811 400kHz**: Original version of the chipset that runs at 400kHz unlike all newer versions that run at 800kHz. You **must** use LEDTYPE.WS2811_400 when using this variant. These are rare now.
     - **APA104**: A knock-off, related to the APA102 but uses the WS2812 protocol.
-- **APA102**: Our current favorite and *New Kid on the Block*. Chipset is integrated into an SMD5050 LED like the WS2812 but uses 2-wire interface instead and supports up to 24Mbps and a whopping 20kHz PWM rate. It is currently sold under the "DotStar" name by Adafruit.
+- **APA102**: Our current favorite and "New Kid on the Block". The chipset is integrated into an SMD5050 LED like the WS2812 but uses a 2-wire interface instead and supports up to 24Mbps and a whopping 20kHz PWM rate. It is currently sold under the "DotStar" name by Adafruit.
 - **LPD8806**: Oldie but still a goody, this chipset is a 2 wire interface that can manage 20Mbps and high PWM rate. The downsides are that each IC controls 2 LEDs and it only has 7 bits per channel instead of 8 so it can only handle 1/8th as many colors.
 - **WS2801**: Mid-price, 2-wire interface with great 8-bit per channel color but only 1Mbps data rate and decent, 2.5kHz, PWM rate.
 
