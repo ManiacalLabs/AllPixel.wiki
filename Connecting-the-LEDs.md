@@ -12,6 +12,19 @@ The AllPixel supports all the popular LED chipsets and a bunch of the not so pop
 - **LPD8806**: Oldie but still a goody, this chipset is a 2 wire interface that can manage 20Mbps and high PWM rate. The downsides are that each IC controls 2 LEDs and it only has 7 bits per channel instead of 8 so it can only handle 1/8th as many colors.
 - **WS2801**: Mid-price, 2-wire interface with great 8-bit per channel color but only 1Mbps data rate and decent, 2.5kHz, PWM rate.
 
+Those are the main chipsets that you'll come across on the market, if you are using one of the others supported by the AllPixel, you likely know exactly why you are using it over the other options.
+
+The AllPixel provides 4 connection pins for hooking up your LEDs:
+
+**<PIC OF CONNECTOR HERE>**
+
+- V+: Power output. Typically 5V but up to 12V supported for LEDs that require it. Required if powering via USB or the onboard power jack. But can be left disconnected if power is connected elsewhere.
+- GND: Common ground. Even if not using USB or the power jack on the AllPixel for power, this connection is *required* so that the data and clock pins have a ground reference.
+- CLK: The clock pin for chipsets that require clocked data. Refer to the table below to know if your chipset requires it.
+- DATA: The pixel data output pin and required by *all* chipsets.
+
+Basically, all chipsets will either have 3 or 4 connectors. 2 are always for ground and power. If there are 3 total wires, only Data is required but if there are 4 wires, both Data and Clock are required.
+
 | Chipset            | type = LEDTYPE. | Data | Clock | Color Bits | Data Rate | PWM Rate
 |--------------------|-----------------|------|-------|------------|-----------|----------
 | LPD8806            | LPD8806         | √    | √     | 7          | 1-20Mbps  | 4kHz
