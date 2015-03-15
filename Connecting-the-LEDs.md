@@ -50,7 +50,7 @@ Second, if your display will be moving or you want to using it in a persistence 
 
 ## Power
 
-Most LEDs will require 5V
+Most LEDs will require 5V and, in general, you can calculate the maximum current draw as 60mA per LED when lit up full white. But that is just a maximum that you should design for when choosing a power supply. In practice it's rare that the draw ever reaches that theoretical maximum.
 
 
 &#9754; [[First Connection to Computer]]    |    [[Library Install and Strip Example]] &#9755;
