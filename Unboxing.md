@@ -1,7 +1,7 @@
 
 ### The AllPixel
 
-**PIC OF ALLPIXEL**
+[[img/AP_KitParts.jpg]]
 
 The AllPixel provides easy USB control of all the major programmable LED strip types. It is compatible with Linux (including the Raspberry Pi), Mac, and Windows platforms, and is capable of driving up to 680 LEDs at high frame rates. The kit comes with the AllPixel board with all surface-mount components pre-soldered. A handful of through-hole parts are included and can be installed based on the LED type you intend to use and how you want to connect the LEDs and external power. A USB cable is also included.
  
