@@ -2,7 +2,7 @@
 
 [[img/AP_PartLocations.jpg]]
 
-### 2x 300 Ohm 1/8W DATA and CLOCK resistors (R6 and R7)
+### 2x 300 Ohm 1/8W DATA and CLK resistors (R6 and R7)
 
 These resistors add a measure of current protection to the Data and Clock lines on the LEDs. Some strips require one or both of these resistors to be installed to ensure correct and reliable use.
 **NOTE:** You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs.
@@ -13,7 +13,7 @@ The barrel jack allows for easy connection of an external LED power supply. The 
 
 ### 1000uF Capacitor
 
-This capacitor sits over the strip Power and Ground lines and helps smooth out the power for the LEDs. Some strips are more sensitive to power rail conditions and recommend such a capacitor be installed for reliable use. Regardless of the strip type, there isn't any harm in installing this capacitor.
+This capacitor sits over the strip V+ and Ground lines and helps smooth out the power for the LEDs. Some strips are more sensitive to power rail conditions and recommend such a capacitor be installed for reliable use. Regardless of the strip type, there isn't any harm in installing this capacitor.
 
 ### 4-pin Screw Terminal Block
 
