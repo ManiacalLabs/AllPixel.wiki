@@ -40,7 +40,7 @@ Basically, all chipsets will either have 3 or 4 connections. 2 are always for gr
 | UCS1903            | UCS1903         | √    |       | 8          | 400kbps   | ?
 | P9813              | P9813           | √    | √     | 8          | 1-15Mbps  | 4.5kHz
 | SM16716            | SM16716         | √    | √     | 8          | ?         | ?  
-| LPD1886            | LPD1886         | √    |       | 12         | 16Mbps    | 400Hz
+| LPD1886            | LPD1886         | √    |       | 12*        | 16Mbps    | 400Hz
 
 ## Chipset Choice Considerations
 
