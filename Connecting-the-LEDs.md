@@ -18,7 +18,7 @@ The AllPixel provides 4 connection pins for hooking up your LEDs:
 
 **Note:** Your LEDs may not have the same pin ordering!
 
- [[img/AP_Connector.jpg]]
+ [[img/AP_Pinout.jpg]]
 
 - V+: Power output. Typically 5V but up to 12V supported for LEDs that require it. Required if powering via USB or the onboard power jack. But can be left disconnected if power is connected elsewhere.
 - GND: Common ground. Even if not using USB or the power jack on the AllPixel for power, this connection is *required* so that the DATA and CLK pins have a ground reference.
