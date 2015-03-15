@@ -23,7 +23,7 @@ The AllPixel provides 4 connection pins for hooking up your LEDs:
 - CLK: The clock pin for chipsets that require clocked data. Refer to the table below to know if your chipset requires it.
 - DATA: The pixel data output pin and required by *all* chipsets.
 
-Basically, all chipsets will either have 3 or 4 connectors. 2 are always for ground and power. If there are 3 total wires, only Data is required but if there are 4 wires, both Data and Clock are required.
+Basically, all chipsets will either have 3 or 4 connectors. 2 are always for ground and power. If there are 3 total wires, only Data is required but if there are 4 wires, both Data and Clock are required. See the following table for details on which pins are required, which LEDTYPE to use, and other chipset specifications.
 
 | Chipset            | type = LEDTYPE. | Data | Clock | Color Bits | Data Rate | PWM Rate
 |--------------------|-----------------|------|-------|------------|-----------|----------
@@ -31,7 +31,7 @@ Basically, all chipsets will either have 3 or 4 connectors. 2 are always for gro
 | WS2801             | WS2801          | √    |       | 8          | 1Mbps     | 2.5kHz 
 | WS2812 <sup>†</sup>| WS2812          | √    |       | 8          | 800kbps   | 400Hz
 | WS2811 400kHz      | WS2811_400      | √    |       | 8          | 400kbps   | 400Hz
-| APA102             | APA102          | √    | √     | 8          | ~24Mbps   | 20khz
+| APA102             | APA102          | √    | √     | 8          | 1-24Mbps  | 20khz
 | TM1809             | TM1809          | √    |       | 8          | 800kbps   | 400Hz
 | TM1803             | TM1803          | √    |       | 8          | 400kbps   | 400Hz
 | TM1804             | TM1804          | √    |       | 8          | 800kbps   | 400Hz 
@@ -40,12 +40,16 @@ Basically, all chipsets will either have 3 or 4 connectors. 2 are always for gro
 | SM16716            | SM16716         | √    | √     | 8          | ?         | ?  
 | LPD1886            | LPD1886         | √    |       | 12         | 16Mbps    | 400Hz
 
-† WS2812 is also known as NEOPIXEL, WS2812B, WS2811, APA104 but is *not* the same as WS2811 400kHz
+## Chipset Choice Considerations
 
-Chart of LED types, required connections (data/clock), and recommended optional hardware. Also include 'type = LEDTYPE.xxxxxx' for each for easy reference? Probably do this in excel and insert image into wiki.
+For a lot of projects, just about any chipset will do and you can go with the cheaper WS2812 or APA102. But certain applications require making the right choice. 
 
-Include close-up of board LED connector.
+First, note that maximum frame-rate will depend on the number of pixels you are trying to control. All chipsets can achieve 100+ FPS if only controlling a few pixels, but if you are using the maximum of 700 that the AllPixel supports, that can drop to < 20 FPS for some of the chipsets with lower data rates. If pushing as many frames as possible is a concern, APA102, LPD8806 and P9813 are great choices because they all support data rates greater than 1Mbps.
 
-Need to specify connection safety/best practices: disconnect power, observe proper ESD safety, etc.
+Second, if your display will be moving or you want to using it in a persistence of vision, like our [POVStick](http://maniacallabs.com/2014/11/19/weekend-project-povstick/) project then you need a chipset that supports a high [PWM](http://en.wikipedia.org/wiki/Pulse-width_modulation) rate. Lower rates will be visible as a flicker when the display is in motion. LPD8806, WS2801, P9813, and especially APA102 are all good options for this. WS2801 won't be able to have as high of a frame-rate, but won't show flicker. LPD8806 and APA102 are by far the best options for this application.
+
+## Power
+
+
 
 &#9754; [[First Connection to Computer]]    |    [[Library Install and Strip Example]] &#9755;
