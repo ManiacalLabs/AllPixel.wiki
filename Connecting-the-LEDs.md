@@ -16,14 +16,16 @@ Those are the main chipsets that you'll come across on the market, if you are us
 
 The AllPixel provides 4 connection pins for hooking up your LEDs:
 
- **< PIC OF CONNECTOR HERE >**
+**Note:** Your LEDs may not have the same pin ordering!
+
+ [[img/AP_Connector.jpg]]
 
 - V+: Power output. Typically 5V but up to 12V supported for LEDs that require it. Required if powering via USB or the onboard power jack. But can be left disconnected if power is connected elsewhere.
-- GND: Common ground. Even if not using USB or the power jack on the AllPixel for power, this connection is *required* so that the data and clock pins have a ground reference.
+- GND: Common ground. Even if not using USB or the power jack on the AllPixel for power, this connection is *required* so that the DATA and CLK pins have a ground reference.
 - CLK: The clock pin for chipsets that require clocked data. Refer to the table below to know if your chipset requires it.
 - DATA: The pixel data output pin and required by *all* chipsets.
 
-Basically, all chipsets will either have 3 or 4 connectors. 2 are always for ground and power. If there are 3 total wires, only Data is required but if there are 4 wires, both Data and Clock are required. See the following table for details on which pins are required, which LEDTYPE to use, and other chipset specifications.
+Basically, all chipsets will either have 3 or 4 connections. 2 are always for ground and power. If there are 3 total wires, only DATA is required but if there are 4 wires, both DATA and CLK are required. See the following table for details on which pins are required, which LEDTYPE to use with the BiblioPixel software library, and other chipset specifications.
 
 | Chipset            | type = LEDTYPE. | DATA | CLK   | Color Bits | Data Rate | PWM Rate
 |--------------------|-----------------|------|-------|------------|-----------|----------
