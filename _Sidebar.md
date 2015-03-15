@@ -1,3 +1,5 @@
+[[Home]]
+
 ##### Hardware Intro
 * [[Unboxing]]
 * [[Installing Optional Components]]
