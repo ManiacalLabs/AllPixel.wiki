@@ -2,7 +2,7 @@ First up, a little primer on the different types of LEDs:
 
 The AllPixel supports all the popular LED chipsets and a bunch of the not so popular ones. The most common ones you will see are:
 
-- **WS2812**: A cheap, 1-wire interface chipset, integrated directly into either an SMD5050 or 8-12mm through-hole LED. Typically cheapest option, but slow data and PWM rate. There are many variants that all use the same protocol:
+- **WS2812**: A 1-wire interface chipset, integrated directly into either an SMD5050 or 8-12mm through-hole LED. Typically the cheapest option, but slow data and PWM rate. There are many variants that all use the same protocol:
     - **Neopixel**: Adafruit's brand name for all of this type of LED
     - **WS2812B**: The 4 pin variant of the SMD5050 package (which originally came with 6 pins as the WS2812).
     - **WS2811**: Bare-IC variant typically used for Christmas style lights and 12V strips (3 RGB LEDs per IC)
