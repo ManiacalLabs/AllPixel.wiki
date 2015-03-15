@@ -48,7 +48,7 @@ For a lot of projects, just about any chipset will do and you can go with the ch
 
 First, note that maximum frame-rate will depend on the number of pixels you are trying to control. All chipsets can achieve 100+ FPS if only controlling a few pixels, but if you are using the maximum of 700 that the AllPixel supports, that can drop to < 20 FPS for some of the chipsets with lower data rates. If pushing as many frames as possible is a concern, APA102, LPD8806 and P9813 are great choices because they all support data rates greater than 1Mbps.
 
-Second, if your display will be moving or you want to using it in a persistence of vision, like our [POVStick](http://maniacallabs.com/2014/11/19/weekend-project-povstick/) project then you need a chipset that supports a high [PWM](http://en.wikipedia.org/wiki/Pulse-width_modulation) rate. Lower rates will be visible as a flicker when the display is in motion. LPD8806, WS2801, P9813, and especially APA102 are all good options for this. WS2801 won't be able to have as high of a frame-rate, but won't show flicker. LPD8806 and APA102 are by far the best options for this application.
+Second, if your display will be moving or you want to use it in a persistence of vision display, like our [POVStick](http://maniacallabs.com/2014/11/19/weekend-project-povstick/) project then you need a chipset that supports a high [PWM](http://en.wikipedia.org/wiki/Pulse-width_modulation) rate. Lower rates will be visible as a flicker when the display is in motion. LPD8806, WS2801, P9813, and especially APA102 are all good options for this. WS2801 won't be able to have as high of a frame-rate, but won't show flicker. LPD8806 and APA102 are by far the best options for this application.
 
 ## Power
 
