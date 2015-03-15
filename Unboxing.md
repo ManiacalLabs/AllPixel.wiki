@@ -29,6 +29,5 @@ Check that you have the following parts:
 * 2 - 4-pin screw terminal blocks (for easy LED hook-up)
 * 1 - 1000uF capacitor (recommended for some LED types, but can be installed regardless of LED type)
 
-# &#9763; WARNING: SCIENCE CONTENT!
 
 &#9754; [[Home]]    |    [[Installing Optional Components]] &#9755;
