@@ -59,5 +59,9 @@ led = LEDStrip(driver)
 led.setMasterBrightess(64) //set to 25% brightness (0-255 is valid)
 ```
 
+- **DC Barrel Jack**: Using the optional [[DC Barrel Jack|Installing-Optional-Components#21mm-dc-barrel-jack]] you can provide up to 5A of current directly from the AllPixel, from any power supply with a 2.1mm, positive-tip, connector. Using this jack it is possible to power LEDs requiring up to 12V as long as they still support 5V logic. Note, however, that there is a voltage drop over the length of LED strips and a good rule to follow is to inject power a *least* every 5 meters or 5A of current draw, which ever will likely come first. Using the AllPixel PowerTap is a great way to do this.
+
+- **Manual Hookup**: Finally, you can roll your own and wire power to your display however necessary. But jut remember that you _**must**_ always connect the GND pin on the AllPixel to the ground of whatever power supply you are using.
+
 
 &#9754; [[First Connection to Computer]]    |    [[Library Install and Strip Example]] &#9755;
