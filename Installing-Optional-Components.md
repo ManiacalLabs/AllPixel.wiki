@@ -35,7 +35,8 @@ This header can be soldered in place of the 4-pin screw terminal to allow the Al
 
 **PIC OF DIODE**
 
-Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off your PC or laptop without the need for an external power supply.  
+Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off your PC or laptop without the need for an external power supply.  The diode causes a slight voltage drop but will still allow enough to drive any 5V LEDs. **DO NOT** replace the diode with anything that would allow reverse current as that would mean that anything plugged into the optional barrel jack would send power *back* to the USB bus on your computer. Since the AllPixel supports up to 12V LEDs, *THIS COULD HARM YOUR COMPUTER!* We assume no responsibility for damage caused by bypassing the protection provided by this diode.
+
 **Caution:** Do not connect an external power supply to the barrel jack or elsewhere on the LED strip if using the USB power diode.  
 **Caution:** This feature is intended to allow for a few hundred milliamps of current (PC USB ports typically supply up to 500mA TOTAL).   
 **Note:** It is strongly recommended to limit the maximum LED brightness in software to decrease the total current draw when using the USB power diode. 
