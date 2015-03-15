@@ -7,6 +7,7 @@ The AllPixel provides easy USB control of all the major programmable LED strip t
  
 Check that you have the following parts:
 
+* 1 - AllPixel PCB
 * 1 - USB cable
 * 1 - 2.1mm DC barrel jack
 * 1 - 4-pin 0.1" male header (for use on breadboards)
@@ -25,6 +26,7 @@ Note that the GND, CLK, and DATA pins are connected from input to output, but th
 
 Check that you have the following parts:
 
+* 1 - PowerTap PCB
 * 1 - 2.1mm DC barrel jack
 * 2 - 4-pin screw terminal blocks (for easy LED hook-up)
 * 1 - 1000uF capacitor (recommended for some LED types, but can be installed regardless of LED type)
