@@ -17,7 +17,7 @@ Check that you have the following parts:
 
 ### The PowerTap
 
-**PIC OF POWERTAP**
+[[img/PT_KitParts.jpg]]
 
 The PowerTap is a small board that allows for easy linking of LED strips/chains. There are input and output 4-pin screw terminals, along with a DC barrel jack for easy insertion of additional power and a 1000uF capacitor for power line noise control.
 
