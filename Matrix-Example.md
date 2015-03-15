@@ -1,4 +1,4 @@
-Now that you have LEDs working in one dimension, let's talk about two dimensions! This is a bit of an advanced topic but needs to be covered. If you do not plan on using the AllPixel to control a matrix of LEDs, feel free to skip to the [[next topic|Basic Animations]].
+Now that you have LEDs working in one dimension, let's talk about two dimensions! This is a bit of an advanced topic but needs to be covered. If you do not plan on using the AllPixel to control a matrix arrangement of LEDs, feel free to skip to the [[next topic|Basic Animations]].
 
 First, to be clear, the AllPixel will not control "true" LED matrices where each pixel actually does have a real (x,y) coordinate. Instead, BiblioPixel provides the ability to map (x,y) coordinates to the one-dimensional index of an LED strip. As far as the AllPixel is concerned, it's an LED strip like any other. But by informing BiblioPixel of how you have laid out the strip into a matrix, you can display two dimensional animations with ease. For example, the below matrices are all logically strips, even if their pixels are laid out in a matrix.
 
@@ -38,7 +38,7 @@ except KeyboardInterrupt:
 
 ```
 
-Be sure to set the number and type of LEDs on line 9, just like in [[Library Install and Strip Example]]. As you can see, DriverSerial just takes a single number of LEDs, but is written as 8\*8 (8 rows by 8 columns) to make it a little more readable. LEDMatrix *can* take a width and height value if your matrix is not square, but by default it assumes a square and tries to set the width and height to the square root of the total number of pixels. It will throw a ValueError exception if this is not possible. 
+Be sure to set the number and type of LEDs on line 8, just like in [[Library Install and Strip Example]]. As you can see, DriverSerial just takes a single number of LEDs, but is written as 8\*8 (8 rows by 8 columns) to make it a little more readable. LEDMatrix *can* take a width and height value if your matrix is not square, but by default it assumes a square and tries to set the width and height to the square root of the total number of pixels. It will throw a ValueError exception if this is not possible. 
 
 Once you run the animation, you should see something like this:
 
