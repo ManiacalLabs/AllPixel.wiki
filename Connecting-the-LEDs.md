@@ -31,7 +31,7 @@ Basically, all chipsets will either have 3 or 4 connections. 2 are always for gr
 |--------------------|-----------------|------|-------|------------|-----------|----------
 | LPD8806            | LPD8806         | √    | √     | 7          | 1-20Mbps  | 4kHz
 | WS2801             | WS2801          | √    |       | 8          | 1Mbps     | 2.5kHz 
-| WS2812 <sup>†</sup>| WS2812          | √    |       | 8          | 800kbps   | 400Hz
+| WS2812             | WS2812          | √    |       | 8          | 800kbps   | 400Hz
 | WS2811 400kHz      | WS2811_400      | √    |       | 8          | 400kbps   | 400Hz
 | APA102             | APA102          | √    | √     | 8          | 1-24Mbps  | 20khz
 | TM1809             | TM1809          | √    |       | 8          | 800kbps   | 400Hz
@@ -40,7 +40,9 @@ Basically, all chipsets will either have 3 or 4 connections. 2 are always for gr
 | UCS1903            | UCS1903         | √    |       | 8          | 400kbps   | ?
 | P9813              | P9813           | √    | √     | 8          | 1-15Mbps  | 4.5kHz
 | SM16716            | SM16716         | √    | √     | 8          | ?         | ?  
-| LPD1886            | LPD1886         | √    |       | 12*        | 16Mbps    | 400Hz
+| LPD1886            | LPD1886         | √    |       | 12<sup>†</sup>   | 16Mbps    | 400Hz
+
+† The LPD1886 chipset supports 12 bits per channel, but the AllPixel is limited to 8 bits.
 
 ## Chipset Choice Considerations
 
