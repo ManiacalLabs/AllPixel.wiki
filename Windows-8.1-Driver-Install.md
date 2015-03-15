@@ -42,4 +42,4 @@ You will be given a list of startup settings that you can change. The one we are
 
 That’s all there is to it. Your PC will then reboot and you will be able to install unsigned drivers without any error message.
 
-Once your computer has rebooted, return to the [[final steps|First-Connection#windows-driver-install]] to complete the process.
+Once your computer has rebooted, return to the [[final steps|First-Connection-to-Computer#windows-driver-install]] to complete the process.
