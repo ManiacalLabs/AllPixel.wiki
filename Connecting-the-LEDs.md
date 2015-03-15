@@ -54,16 +54,15 @@ Second, if your display will be moving or you want to use it in a persistence of
 
 Most LEDs will require 5V and, in general, you can calculate the maximum current draw as 60mA per LED when lit up full white. But that is just a maximum that you should design for when choosing a power supply. In practice it's rare that the draw ever reaches that theoretical maximum, as the power draw heavily depends on what is currently being displayed. There are 3 main ways you can provide power to your display:
 
-- **USB**: For 5V strips, it is possible power a *small* amount of LEDs directly off of USB power. Depending on the animation, this could be as many as 60 pixels. To do so, you must install the [[USB Power Diode|Installing-Optional-Components#1n5817-schottky-diode-aka-the-usb-power-diode]]. This will allow you to source up to a little under 500mA (the AllPixel requires about 65mA itself). If you go over this limit, the built-in poly-fuse will automatically trip before any damage could be done to your computer. If this happens, just unplug the AllPixel and the fuse will reset within a few minutes. To help decrease the current draw when using this power method, we recommend decreasing the master brightness like so:
+- **DC Barrel Jack**: Using the optional [[DC Barrel Jack|Installing-Optional-Components#21mm-dc-barrel-jack]] you can provide up to 5A of current directly from the AllPixel using any power supply with a 2.1mm, positive-tip, connector. Using this jack it is possible to power LEDs requiring up to 12V as long as they still support 5V logic. Note, however, that there is a voltage drop over the length of LED strips and a good rule to follow is to inject power a *least* every 5 meters or 5A of current draw, which ever will likely come first. Using the [[AllPixel PowerTap|Unboxing#the-powertap]] is a great way to do this.
+
+- **Manual Hookup**: You can "roll your own" and wire power to your display however necessary. But jut remember that you _**must**_ always connect the GND pin on the AllPixel to the ground of whatever power supply you are using.
+
+- **USB**: For 5V strips, it is possible to power a *small* amount of LEDs directly from the USB connection. Depending on the animation, this could be as many as 100 pixels. To do so, you must install the [[USB Power Diode|Installing-Optional-Components#1n5817-schottky-diode-aka-the-usb-power-diode]]. This will allow you to source up to a little under 500mA (the AllPixel requires about 65mA itself). If you go over this limit, the built-in poly-fuse will automatically trip before any damage could be done to your computer. If this happens, just unplug the AllPixel and the fuse will reset within a few minutes. To help decrease the current draw when using this power method, we recommend decreasing the master brightness like so:
 
 ```python
 led = LEDStrip(driver)
 led.setMasterBrightess(64) //set to 25% brightness (0-255 is valid)
 ```
-
-- **DC Barrel Jack**: Using the optional [[DC Barrel Jack|Installing-Optional-Components#21mm-dc-barrel-jack]] you can provide up to 5A of current directly from the AllPixel, from any power supply with a 2.1mm, positive-tip, connector. Using this jack it is possible to power LEDs requiring up to 12V as long as they still support 5V logic. Note, however, that there is a voltage drop over the length of LED strips and a good rule to follow is to inject power a *least* every 5 meters or 5A of current draw, which ever will likely come first. Using the AllPixel PowerTap is a great way to do this.
-
-- **Manual Hookup**: Finally, you can roll your own and wire power to your display however necessary. But jut remember that you _**must**_ always connect the GND pin on the AllPixel to the ground of whatever power supply you are using.
-
 
 &#9754; [[First Connection to Computer]]    |    [[Library Install and Strip Example]] &#9755;
