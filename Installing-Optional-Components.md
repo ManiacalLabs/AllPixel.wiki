@@ -2,7 +2,7 @@
 
 [[img/AP_PartLocations.jpg]]
 
-### 2x 300 Ohm 1/8W DATA and CLK resistors (R6 and R7)
+### 2x 300 Ohm 1/8W DATA and CLK Resistors (R6 and R7)
 
 These resistors add a measure of current protection to the Data and Clock lines on the LEDs. Some strips require one or both of these resistors to be installed to ensure correct and reliable use.
 **NOTE:** You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs.
@@ -19,11 +19,11 @@ This capacitor sits over the strip V+ and Ground lines and helps smooth out the 
 
 The screw terminal block can be installed to enable quick connection and removal of LED strips.
 
-### 4-pin 0.1" male header
+### 4-pin 0.1" Male Header
 
 This header can be soldered in place of the 4-pin screw terminal to allow the AllPixel to be used on a breadboard.
 
-### 1N5817 Schottky Diode (a.k.a the USB power diode)
+### 1N5817 Schottky Diode (a.k.a the USB Power Diode)
 
 Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off your PC or laptop without the need for an external power supply.  The diode causes a slight voltage drop but will still allow enough to drive any 5V LEDs. **DO NOT** replace the diode with anything that would allow reverse current as that would mean that anything plugged into the optional barrel jack would send power *back* to the USB bus on your computer. Since the AllPixel supports up to 12V LEDs, *THIS COULD HARM YOUR COMPUTER!* We assume no responsibility for damage caused by bypassing the protection provided by this diode.
 
