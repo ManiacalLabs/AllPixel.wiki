@@ -17,6 +17,6 @@ for i in range(200):
    led.update()
 ```
 
-As you can see, instead of passing LEDStrip a single driver, you can give it multiple and the display will be split between the two separate drivers. There's a lot of options in how it can be configured, which is a discussion better suited for the official [Multiple Driver BiblioPixel Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki/Multiple-Driver-Support)
+As you can see, instead of passing LEDStrip a single driver, you can give it multiple and the display will be split between the two separate drivers. There's a lot of options in how this can be configured, which is a discussion better suited for the official [Multiple Driver BiblioPixel Wiki page](https://github.com/ManiacalLabs/BiblioPixel/wiki/Multiple-Driver-Support)
 
 &#9754; [[Basic Animations]]
