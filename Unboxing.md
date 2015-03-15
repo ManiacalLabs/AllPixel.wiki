@@ -26,7 +26,6 @@ Note that the ground, clock, and data pins are connected from input to output, b
 Check that you have the following parts:
 
 * 1 - 2.1mm DC barrel jack
-* 1 - 4-pin 0.1" male header (for use on breadboards)
 * 2 - 4-pin screw terminal blocks (for easy LED hook-up)
 * 1 - 1000uF capacitor (recommended for some LED types, but can be installed regardless of LED type)
 
