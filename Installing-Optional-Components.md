@@ -4,7 +4,7 @@
 
 ### 2x 300 Ohm 1/8W DATA and CLK Resistors (R6 and R7)
 
-These resistors add a measure of current protection to the Data and Clock lines on the LEDs. Some strips require one or both of these resistors to be installed to ensure correct and reliable use.
+These resistors add a measure of current protection to the Data and Clock lines on the LEDs. Some strips require one or both of these resistors to be installed to ensure correct and reliable use. Both resistors can be safely installed for use with all LED strips.
 **NOTE:** You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs.
 
 ### 2.1mm DC Barrel Jack
@@ -25,7 +25,7 @@ This header can be soldered in place of the 4-pin screw terminal to allow the Al
 
 ### 1N5817 Schottky Diode (a.k.a the USB Power Diode)
 
-Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off of your PC or laptop without the need for an external power supply.  The diode causes a slight voltage drop but will still allow enough to drive any 5V LEDs. **DO NOT** replace the diode with anything that would allow reverse current as that would mean that anything plugged into the optional barrel jack would send power *back* to the USB bus on your computer. Since the AllPixel supports up to 12V LEDs, *THIS COULD HARM YOUR COMPUTER!* We assume no responsibility for damage caused by bypassing the protection provided by this diode.
+Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off of your PC or laptop without the need for an external power supply.  The diode causes a slight voltage drop but will still allow enough to drive any 5V LEDs. **DO NOT** replace the diode with anything that would allow reverse current as that would mean that anything plugged into the optional barrel jack would send power *back* to the USB bus on your computer. Since the AllPixel supports up to 12V LEDs, *THIS COULD HARM YOUR COMPUTER!* We assume no responsibility for damage caused by bypassing the protection provided by this diode. Be very careful to align the screen-printed line on the board with the silver band on the diode.
   
 **Caution:** This feature is intended to allow for a few hundred milliamps of current to the LEDs (Approximately 400mA).   
 **Note:** It is strongly recommended to limit the maximum LED brightness in software to decrease the total current draw when using the USB power diode. Using the [[BiblioPixel library|Library Install and Strip Example]], this can be done like so:
