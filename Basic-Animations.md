@@ -38,7 +38,7 @@ led.update()
 
 Check out the Wiki for [LEDStrip](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDStrip) and [LEDMatrix](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDMatrix) to learn more about the functions available for directly setting pixels.
 
-All of this just leads into what BiblioPixel really excels at... wrapping code like what you see above into animation classes. The benefit of using an animation class is that *many* mundane aspects of handling an animation are handled for you! All you need to do is write what happens for each new frame, but things like frame-rate, performance metrics, total number of frames to run, pushing the pixels to the display, and much more are handled for you!
+All of this just leads into what BiblioPixel really excels at... wrapping code like what you see above into animation classes. The benefit of using an animation class is that *many* mundane aspects of managing an animation are handled for you! All you need to do is write what happens for each new frame, but things like frame-rate, performance metrics, total number of frames to run, pushing the pixels to the display, and much more are taken care of for you!
 
 For example (download [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelAnim.py)):
 
