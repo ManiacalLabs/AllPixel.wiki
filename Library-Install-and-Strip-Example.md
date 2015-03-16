@@ -63,7 +63,7 @@ It should display something like this:
 
 No matter how many LEDs you configured above, you will only see the first 10 light up in this case because that is all this test animation controls.
 
-If the RGB ordering is correct, the pattern should start with 1 red led, 2 green leds, and 3 blue leds. If you see different colors, the count of each color tells you the position for that color in the channel order. So, for example, if you see 2 Blue, and 1 Red, and 3 Green leds then the channel order should be RBG (Red, Blue, Green) and the driver should be configured as such:
+If the RGB ordering is correct, the pattern should start with 1 red, 2 green, and 3 blue LEDs. If you see different colors, the count of each color tells you the position for that color in the channel order. So, for example, if you see 2 Blue, and 1 Red, and 3 Green LEDs then the channel order should be RBG (Red, Blue, Green) and the driver should be configured as such:
 
 ```python
 driver = DriverSerial(num = 10, type = LEDTYPE.WS2812B, c_order = ChannelOrder.RBG)
