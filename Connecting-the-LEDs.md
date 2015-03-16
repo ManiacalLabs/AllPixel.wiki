@@ -3,7 +3,7 @@ First up, a little primer on the different types of LEDs:
 The AllPixel supports all the popular LED chipsets and a bunch of the not so popular ones. The most common ones you will see are:
 
 - **WS2812**: A 1-wire interface chipset, integrated directly into either an SMD5050 or 8-12mm through-hole LED. Typically the cheapest option, but slow data and PWM rate. There are many variants that all use the same protocol:
-    - **NeopPixel**: Adafruit's brand name for all of this type of LED
+    - **NeoPixel**: Adafruit's brand name for all of this type of LED
     - **WS2812B**: The 4 pin variant of the SMD5050 package (which originally came with 6 pins as the WS2812).
     - **WS2811**: Bare-IC variant typically used for Christmas style lights and 12V strips (3 RGB LEDs per IC)
     - **WS2811 400kHz**: Original version of the chipset that runs at 400kHz unlike all newer versions that run at 800kHz. You **must** use LEDTYPE.WS2811_400 when using this variant. These are rare now.
@@ -58,7 +58,7 @@ Most LEDs will require 5V and, in general, you can calculate the maximum current
 
 - **DC Barrel Jack**: Using the optional [[DC Barrel Jack|Installing-Optional-Components#21mm-dc-barrel-jack]] you can provide up to 5A of current directly from the AllPixel using any power supply with a 2.1mm, positive-tip, connector. Using this jack it is possible to power LEDs requiring up to 12V as long as they still support 5V logic. Note, however, that there is a voltage drop over the length of LED strips and a good rule to follow is to inject power a *least* every 5 meters or 5A of current draw, which ever will likely come first. Using the [[AllPixel PowerTap|Unboxing#the-powertap]] is a great way to do this.
 
-- **Manual Hookup**: You can "roll your own" and wire power to your display however necessary. But jut remember that you _**must**_ always connect the GND pin on the AllPixel to the ground of whatever power supply you are using.
+- **Manual Hookup**: You can "roll your own" and wire power to your display however necessary. But just remember that you _**must**_ always connect the GND pin on the AllPixel to the ground of whatever power supply you are using.
 
 - **USB**: For 5V strips, it is possible to power a *small* amount of LEDs directly from the USB connection. Depending on the animation, this could be as many as 100 pixels. To do so, you must install the [[USB Power Diode|Installing-Optional-Components#1n5817-schottky-diode-aka-the-usb-power-diode]]. This will allow you to source up to a little over 400mA to the LEDs (the AllPixel requires about 65mA itself). If you go over this limit, the built-in poly-fuse will automatically trip before any damage could be done to your computer. If this happens, just unplug the AllPixel and the fuse will reset within a few minutes. To help decrease the current draw when using this power method, we recommend decreasing the master brightness in software like so:
 
