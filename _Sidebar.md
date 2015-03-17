@@ -1,4 +1,4 @@
-##### [[Home]]
+##### [[Home|AllPixel Quickstart Guide]]
 
 ##### Hardware Intro
 * [[Unboxing]]
