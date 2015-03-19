@@ -9,12 +9,19 @@ These resistors add a measure of current protection to the Data and Clock lines 
 
 To install the resistors, bend the leads and one each in the holes for R6 & R7:
 [[img/AP_RTop.jpg]]
+
 Flip the board, solder all 4 leads and snip them.
 [[img/AP_RSnip.jpg]]
 
 ### 2.1mm DC Barrel Jack
 
 The barrel jack allows for easy connection of an external LED power supply. The AllPixel is designed to safely handle **up to 5A** on this connection. Note that his connection will only power the LEDs and a USB connection is required to power and communicate with the AllPixel.
+
+Insert the jack into the 3 mounting holes. The fit may be snug. Make sure it sits perfectly flush on the board.
+[[img/AP_JTop.jpg]]
+
+Flip the board and solder each mount. Start by tacking each down with a small amount of solder so it doesn't move and then, one at a time, hold the iron tip touching both the post and the pad and slowly feed solder in until the hole fills. It *will* require quite a bit of solder. **WARNING**: The jack will be *quite* hot after this.
+[[img/AP_JBottom.jpg]]
 
 ### 1000uF Capacitor
 
@@ -30,7 +37,13 @@ This header can be soldered in place of the 4-pin screw terminal to allow the Al
 
 ### 1N5817 Schottky Diode (a.k.a the USB Power Diode)
 
-Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off of your PC or laptop without the need for an external power supply.  The diode causes a slight voltage drop but will still allow enough to drive any 5V LEDs. **DO NOT** replace the diode with anything that would allow reverse current as that would mean that anything plugged into the optional barrel jack would send power *back* to the USB bus on your computer. Since the AllPixel supports up to 12V LEDs, *THIS COULD HARM YOUR COMPUTER!* We assume no responsibility for damage caused by bypassing the protection provided by this diode. Be very careful to align the screen-printed line on the board with the silver band on the diode.
+Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off of your PC or laptop without the need for an external power supply.  The diode causes a slight voltage drop but will still allow enough to drive any 5V LEDs. **DO NOT** replace the diode with anything that would allow reverse current as that would mean that anything plugged into the optional barrel jack would send power *back* to the USB bus on your computer. Since the AllPixel supports up to 12V LEDs, *THIS COULD HARM YOUR COMPUTER!* We assume no responsibility for damage caused by bypassing the protection provided by this diode. 
+
+Be very careful to align the screen-printed line on the board with the silver band on the diode.
+[[img/AP_JTop.jpg]]
+
+Flip the board and solder both leads, then snip flush:
+[[img/AP_DBottom.jpg]]
   
 **Caution:** This feature is intended to allow for a few hundred milliamps of current to the LEDs (Approximately 400mA).   
 **Note:** It is strongly recommended to limit the maximum LED brightness in software to decrease the total current draw when using the USB power diode. Using the [[BiblioPixel library|Library Install and Strip Example]], this can be done like so:
