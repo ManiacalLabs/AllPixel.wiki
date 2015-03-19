@@ -10,7 +10,7 @@ import bibliopixel.colors as colors
 driverA = DriverSerial(LEDTYPE.LPD8806, 100, deviceID = 1)
 driverB = DriverSerial(LEDTYPE.APA102, 50, deviceID = 2)
 
-led = LEDStrip(150, [driverA, driverB])
+led = LEDStrip([driverA, driverB])
 
 for i in range(150):
    led.fill(colors.Red, 0, i)
