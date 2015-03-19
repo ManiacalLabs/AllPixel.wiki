@@ -5,7 +5,10 @@
 ### 2x 300 Ohm 1/8W DATA and CLK Resistors (R6 and R7)
 
 These resistors add a measure of current protection to the Data and Clock lines on the LEDs. Some strips require one or both of these resistors to be installed to ensure correct and reliable use. Both resistors can be safely installed for use with all LED strips.
-**NOTE:** You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs.
+**NOTE:** You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs. Just a tiny amount of solder is needed to make the jump. As long as both sides are connected. 
+
+To install the resistors, bend the leads and one each in the holes for R6 & R7:
+
 
 ### 2.1mm DC Barrel Jack
 
