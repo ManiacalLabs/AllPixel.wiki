@@ -8,7 +8,9 @@ These resistors add a measure of current protection to the Data and Clock lines 
 **NOTE:** You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs. Just a tiny amount of solder is needed to make the jump. As long as both sides are connected. 
 
 To install the resistors, bend the leads and one each in the holes for R6 & R7:
-
+[[img/AP_RTop.jpg]]
+Flip the board, solder all 4 leads and snip them.
+[[img/AP_RSnip.jpg]]
 
 ### 2.1mm DC Barrel Jack
 
