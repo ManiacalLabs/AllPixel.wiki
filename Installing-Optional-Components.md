@@ -25,7 +25,7 @@ Flip the board and solder each mount. Start by tacking each down with a small am
 
 ### 1N5817 Schottky Diode (a.k.a the USB Power Diode)
 
-*Note: DO NOT install this unless you know you will use USB power.*
+**Note: DO NOT install this unless you know you will use USB power.**
 
 Installing this diode allows for **very small runs** of LEDs to be powered directly off of the AllPixel's USB connection. This would allow you to drive a few LEDs directly off of your PC or laptop without the need for an external power supply.  The diode causes a slight voltage drop but will still allow enough to drive any 5V LEDs. **DO NOT** replace the diode with anything that would allow reverse current as that would mean that anything plugged into the optional barrel jack would send power *back* to the USB bus on your computer. Since the AllPixel supports up to 12V LEDs, *THIS COULD HARM YOUR COMPUTER!* We assume no responsibility for damage caused by bypassing the protection provided by this diode. 
 
