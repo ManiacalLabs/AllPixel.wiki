@@ -17,6 +17,6 @@ Next, install the 1000uF capacitor, making sure the stripe points towards the ne
 Solder and trim the leads.
 [[img/PT_CSnip.jpg]]
 
-Finally, install the terminal blocks. *Make sure the openings are facing to the outside of the board!*
+Finally, install the terminal blocks. ***Make sure the openings are facing to the outside of the board!***
 [[img/PT_TermTop.jpg]]
 
