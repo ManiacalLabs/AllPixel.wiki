@@ -66,6 +66,8 @@ The terminal holes are offset and should hold onto the terminal pins easily whil
 
 This header can be soldered in place of the 4-pin screw terminal to allow the AllPixel to be used on a breadboard.
 
+### The PowerTap
 
+Click this link for a guide to [[Assembling the PowerTap]]
 
 &#9754; [[Unboxing]]    |    [[First Connection to Computer]] &#9755;
