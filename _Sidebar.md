@@ -3,6 +3,7 @@
 ##### Hardware Intro
 * [[Unboxing]]
 * [[Installing Optional Components]]
+    * [[Assembling the PowerTap]]
 * [[First Connection to Computer]]
     * [[Windows 8.1 Driver Install]]
 * [[Connecting the LEDs]]
