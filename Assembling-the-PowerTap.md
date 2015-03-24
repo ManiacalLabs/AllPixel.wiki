@@ -20,3 +20,5 @@ Solder and trim the leads.
 Finally, install the terminal blocks. ***Make sure the openings are facing to the outside of the board!***
 [[img/PT_TermTop.jpg]]
 
+Flip the board over and solder the terminals.
+[[img/PT_TermSoldered.jpg]]
