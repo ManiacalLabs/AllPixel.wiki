@@ -1,6 +1,6 @@
 **First: Follow the BiblioPixel [installation instructions](https://github.com/ManiacalLabs/BiblioPixel/wiki/Installation).**
 
-**IMPORTANT: You MUST have pyserial 2.7 in order to communicate with the AllPixel. Install using "pip install pyserial --upgrade".**
+**IMPORTANT: You MUST have pyserial 2.7 in order to communicate with the AllPixel. Install using "sudo pip install pyserial --upgrade". (sudo not needed on Windows)**
 
 **IMPORTANT: You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs!**
 
