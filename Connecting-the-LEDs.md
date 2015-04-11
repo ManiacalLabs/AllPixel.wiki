@@ -27,7 +27,7 @@ The AllPixel provides 4 connection pins for hooking up your LEDs:
 
 Basically, all chipsets will either have 3 or 4 connections. 2 are always for ground and power. If there are 3 total wires, only DATA is required but if there are 4 wires, both DATA and CLK are required. See the following table for details on which pins are required, which LEDTYPE to use with the BiblioPixel software library, and other chipset specifications.
 
-| Chipset            | type = LEDTYPE. | DATA | CLK   | Color Bits | Data Rate | PWM Rate
+| Chipset            | type = LEDTYPE. | DATA (R6) | CLK (R7)   | Color Bits | Data Rate | PWM Rate
 |--------------------|-----------------|------|-------|------------|-----------|----------
 | LPD8806            | LPD8806         | √    | √     | 7          | 1-20Mbps  | 4kHz
 | WS2801             | WS2801          | √    |       | 8          | 1Mbps     | 2.5kHz 
