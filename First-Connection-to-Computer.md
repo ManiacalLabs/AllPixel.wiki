@@ -44,7 +44,7 @@ The exact name may be different depending on any other installed devices or the 
 Launch the command line and run the following command:
 
 ```
-ls /dev/tty.ACM*
+ls /dev/ttyACM*
 ```
 
 You should see something like the following:
