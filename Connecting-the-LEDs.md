@@ -25,7 +25,7 @@ The AllPixel provides 4 connection pins for hooking up your LEDs:
 - CLK: The clock pin for chipsets that require clocked data. Refer to the table below to know if your chipset requires it.
 - DATA: The pixel data output pin and required by *all* chipsets.
 
-Basically, all chipsets will either have 3 or 4 connections. 2 are always for ground and power. If there are 3 total wires, only DATA is required but if there are 4 wires, both DATA and CLK are required. See the following table for details on which pins are required, which LEDTYPE to use with the BiblioPixel software library, and other chipset specifications.
+Basically, all chipsets will either have 3 or 4 connections. 2 are always for ground and power. If there are 3 total wires, only DATA is required but if there are 4 wires, both DATA and CLK are required. See the following table for details on which pins are required, which LEDTYPE to use with the BiblioPixel software library, and other chipset specifications. Note the R6 and R7 designations on DATA and CLK these are the resistor/jumper pads mentioned in the [[Optional Components|Installing-Optional-Components#2x-300-ohm-18w-data-and-clk-resistors-r6-and-r7]] section. If there is a check in the column than that resistor must be installed or the pad must be jumped. The resistors are intended mainly for the WS2812 chipset but we've found there's no harm in installing them for all chipsets.
 
 | Chipset            | type = LEDTYPE. | DATA (R6) | CLK (R7)   | Color Bits | Data Rate | PWM Rate
 |--------------------|-----------------|------|-------|------------|-----------|----------
