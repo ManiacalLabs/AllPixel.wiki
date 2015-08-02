@@ -1,5 +1,7 @@
 Windows 8 and 8.1 require digitally signed drivers, but the AllPixel uses a generic USB Serial driver which is unsigned. So there's a few hoops to jump through in order to install the driver. If still on Windows 8 follow the directions [here](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8). But if running 8.1, follow the directions below:
 
+First download the [Windows INF file](https://raw.githubusercontent.com/ManiacalLabs/AllPixel/master/drivers/GenericSerialUSB.inf) (right-click and save).
+
 Press the Win + C keyboard combination to bring up the Charms Bar, then click on the Settings Charm.
 
 [[img/Win8Driver_1.png]]
