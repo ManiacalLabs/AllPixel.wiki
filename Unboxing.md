@@ -13,7 +13,7 @@ And the newer AllPixelMini which is smaller and is fully assembled:
 
 [[img/APM_Front.png]]
 
-If you have the newer AllPixelMini as shown above, congratulations! You can skip directly to connecting the [[First-Connection-to-Computer|AllPixelMini to your computer]]. Otherwise, continue below.
+If you have the newer AllPixelMini as shown above, congratulations! You can skip directly to connecting the [[AllPixelMini to your computer|First-Connection-to-Computer]]. Otherwise, continue below.
 
 ### Original AllPixel Kit Parts
 
