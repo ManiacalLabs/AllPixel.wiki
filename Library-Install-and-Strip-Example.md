@@ -31,7 +31,7 @@ bibliopixel.log.setLogLevel(bibliopixel.log.DEBUG)
 # Load driver for the AllPixel
 from bibliopixel.drivers.serial import *
 # set number of pixels & LED type here
-driver = Serial(num = 10, type = LEDTYPE.WS2812B)
+driver = Serial(num = 10, ledtype = LEDTYPE.WS2812B)
 
 # load the LEDStrip class
 from bibliopixel.layout import *
@@ -67,7 +67,7 @@ No matter how many LEDs you configured above, you will only see the first 10 lig
 If the RGB ordering is correct, the pattern should start with 1 Red, 2 Green, and 3 Blue LEDs. If you see different colors, the count of each color tells you the position for that color in the channel order. So, for example, if you see 2 Blue, and 1 Red, and 3 Green LEDs then the channel order should be RBG (Red, Blue, Green) and the driver should be configured as such:
 
 ```python
-driver = Serial(num = 10, type = LEDTYPE.WS2812B, c_order = ChannelOrder.RBG)
+driver = Serial(num = 10, ledtype = LEDTYPE.WS2812B, c_order = ChannelOrder.RBG)
 ```
 
 For more details on controlling strips of LEDs, check out the [LEDStrip documentation](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDStrip) on the [BiblioPixel Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki).
