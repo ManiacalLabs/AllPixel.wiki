@@ -4,13 +4,13 @@ The AllPixel has a limit of 700 pixels per board which is probably enough for mo
 
 ```python
 from bibliopixel.led import *
-from bibliopixel.drivers.serial_driver import *
+from bibliopixel.drivers.serial import *
 import bibliopixel.colors as colors
 
-driverA = DriverSerial(LEDTYPE.LPD8806, 100, deviceID = 1)
-driverB = DriverSerial(LEDTYPE.APA102, 50, deviceID = 2)
+driverA = Serial(LEDTYPE.LPD8806, 100, deviceID = 1)
+driverB = Serial(LEDTYPE.APA102, 50, deviceID = 2)
 
-led = LEDStrip([driverA, driverB])
+led = Strip([driverA, driverB])
 
 for i in range(150):
    led.fill(colors.Red, 0, i)
