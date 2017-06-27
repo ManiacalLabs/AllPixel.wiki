@@ -43,7 +43,7 @@ All of this just leads into what BiblioPixel really excels at... wrapping code l
 
 ```python
 #load the AllPixel driver. Works for Strip AND Matrix
-from bibliopixel.drivers.serial_driver import *
+from bibliopixel.drivers.serial import *
 driver = Serial(num = 8*8, type = LEDTYPE.WS2812B)
 
 #import the bibliopixel base classes
