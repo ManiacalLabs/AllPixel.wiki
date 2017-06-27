@@ -10,9 +10,9 @@ from bibliopixel import *
 
 #Try Matrix
 led = Matrix(driver, 
-				rotation = Rotation.ROTATE_0, 
-				vert_flip = False,
-				serpentine = True)
+	     rotation = Rotation.ROTATE_0, 
+	     vert_flip = False,
+	     serpentine = True)
 
 for x in range(8):
 	for y in range(8):
@@ -44,7 +44,7 @@ All of this just leads into what BiblioPixel really excels at... wrapping code l
 ```python
 #load the AllPixel driver. Works for Strip AND Matrix
 from bibliopixel.drivers.serial_driver import *
-driver = DriverSerial(num = 8*8, type = LEDTYPE.WS2812B)
+driver = Serial(num = 8*8, type = LEDTYPE.WS2812B)
 
 #import the bibliopixel base classes
 from bibliopixel import *
