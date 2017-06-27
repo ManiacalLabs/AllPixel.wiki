@@ -1,6 +1,6 @@
 **First: Follow the BiblioPixel [installation instructions](https://github.com/ManiacalLabs/BiblioPixel/wiki/Installation).**
 
-**IMPORTANT: BiblioPixel v3 now required Python 3.4+! If you must use Python 2, please follow the [BiblioPixel v2 install instructions](https://github.com/ManiacalLabs/BiblioPixel2/wiki/Installation)**
+**IMPORTANT: BiblioPixel v3 now requires Python 3.4+! If you must use Python 2, please follow the [BiblioPixel v2 install instructions](https://github.com/ManiacalLabs/BiblioPixel2/wiki/Installation)**
 
 **IMPORTANT: You MUST have pyserial 3.0+ in order to communicate with the AllPixel. Install using "sudo pip install pyserial --upgrade". (sudo not needed on Windows)**
 
