@@ -16,7 +16,7 @@ bibliopixel.log.setLogLevel(bibliopixel.log.DEBUG)
 #Load driver for the AllPixel
 from bibliopixel.drivers.serial import Serial, LEDTYPE
 #set number of pixels & LED type here 
-driver = Serial(num = 8*8, type = LEDTYPE.WS2812B)
+driver = Serial(num = 8*8, ledtype = LEDTYPE.WS2812B)
 
 #load the LEDMatrix class
 from bibliopixel import Matrix, Rotation
