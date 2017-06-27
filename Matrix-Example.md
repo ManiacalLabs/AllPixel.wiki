@@ -14,15 +14,15 @@ import bibliopixel
 bibliopixel.log.setLogLevel(bibliopixel.log.DEBUG)
 
 #Load driver for the AllPixel
-from bibliopixel.drivers.serial_driver import *
+from bibliopixel.drivers.serial import Serial, LEDTYPE
 #set number of pixels & LED type here 
-driver = DriverSerial(num = 8*8, type = LEDTYPE.WS2812B)
+driver = Serial(num = 8*8, type = LEDTYPE.WS2812B)
 
 #load the LEDMatrix class
-from bibliopixel.led import *
+from bibliopixel import Matrix, Rotation
 #change rotation, vert_flip, and serpentine as needed by your display
-led = LEDMatrix(driver, 
-				rotation = MatrixRotation.ROTATE_0, 
+led = Matrix(driver, 
+				rotation = Rotation.ROTATE_0, 
 				vert_flip = False,
 				serpentine = True)
 
