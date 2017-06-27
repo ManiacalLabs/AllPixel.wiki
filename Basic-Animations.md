@@ -3,7 +3,7 @@ The [LEDStrip](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDStrip) and [L
 ```python
 #load the AllPixel driver. Works for Strip AND Matrix
 from bibliopixel.drivers.serial import *
-driver = Serial(num = 8*8, type = LEDTYPE.WS2812B)
+driver = Serial(num = 8*8, ledtype = LEDTYPE.WS2812B)
 
 #import the bibliopixel base classes
 from bibliopixel import *
@@ -44,7 +44,7 @@ All of this just leads into what BiblioPixel really excels at... wrapping code l
 ```python
 #load the AllPixel driver. Works for Strip AND Matrix
 from bibliopixel.drivers.serial import *
-driver = Serial(num = 8*8, type = LEDTYPE.WS2812B)
+driver = Serial(num = 8*8, ledtype = LEDTYPE.WS2812B)
 
 #import the bibliopixel base classes
 from bibliopixel import *
