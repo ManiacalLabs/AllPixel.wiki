@@ -2,8 +2,6 @@
 
 **IMPORTANT: BiblioPixel v3 now requires Python 3.4+! If you must use Python 2, please follow the [BiblioPixel v2 install instructions](https://github.com/ManiacalLabs/BiblioPixel2/wiki/Installation)**
 
-**IMPORTANT: You MUST have pyserial 3.0+ in order to communicate with the AllPixel. Install using "sudo pip install pyserial --upgrade". (sudo not needed on Windows)**
-
 **IMPORTANT: You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs!**
 
 The AllPixel has been designed in conjunction with the [BiblioPixel](https://github.com/ManiacalLabs/BiblioPixel) Python library, allowing it to be controlled from anything that supports Python and USB Serial. Testing the AllPixel for the first time is easy. The supported LED types are listed below. **Be sure to change your LED type on line 8 of the below code example** ('type = LEDTYPE.xxxxxx').
