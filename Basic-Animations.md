@@ -1,16 +1,16 @@
 The [LEDStrip](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDStrip) and [LEDMatrix](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDMatrix) classes have many functions with which to update pixels directly, without needing an animation class. For example (download [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelRaw.py)):
 
 ```python
-#load the AllPixel driver. Works for LEDStrip AND LEDMatrix
-from bibliopixel.drivers.serial_driver import *
-driver = DriverSerial(num = 8*8, type = LEDTYPE.WS2812B)
+#load the AllPixel driver. Works for Strip AND Matrix
+from bibliopixel.drivers.serial import *
+driver = Serial(num = 8*8, type = LEDTYPE.WS2812B)
 
 #import the bibliopixel base classes
 from bibliopixel import *
 
-#Try LEDMatrix
-led = LEDMatrix(driver, 
-				rotation = MatrixRotation.ROTATE_0, 
+#Try Matrix
+led = Matrix(driver, 
+				rotation = Rotation.ROTATE_0, 
 				vert_flip = False,
 				serpentine = True)
 
@@ -21,8 +21,8 @@ led.update()
 
 raw_input("...")
 
-#Now try with LEDStrip
-led = LEDStrip(driver)
+#Now try with Strip
+led = Strip(driver)
 
 for i in range(8*8):
 	led.set(i, colors.hue2rgb((i*4)%256))
@@ -40,10 +40,9 @@ Check out the Wiki for [LEDStrip](https://github.com/ManiacalLabs/BiblioPixel/wi
 
 All of this just leads into what BiblioPixel really excels at... wrapping code like what you see above into animation classes. The benefit of using an animation class is that *many* mundane aspects of managing an animation are handled for you! All you need to do is write what happens for each new frame, but things like frame-rate, performance metrics, total number of frames to run, pushing the pixels to the display, and much more are taken care of for you!
 
-For example (download [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelAnim.py)):
 
 ```python
-#load the AllPixel driver. Works for LEDStrip AND LEDMatrix
+#load the AllPixel driver. Works for Strip AND Matrix
 from bibliopixel.drivers.serial_driver import *
 driver = DriverSerial(num = 8*8, type = LEDTYPE.WS2812B)
 
@@ -61,8 +60,8 @@ class BasicAnimTest(BaseStripAnim):
         self._step += amt
 
 
-#Now try with LEDStrip
-led = LEDStrip(driver)
+#Now try with Strip
+led = Strip(driver)
 
 try:
 	anim = BasicAnimTest(led)
