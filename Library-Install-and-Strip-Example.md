@@ -1,8 +1,8 @@
 **First: Follow the BiblioPixel [installation instructions](https://github.com/ManiacalLabs/BiblioPixel/wiki/Installation).**
 
-**IMPORTANT: Python 2.7.x is REQUIRED. BiblioPixel is NOT 3.x compatible!**
+**IMPORTANT: BiblioPixel v3 now required Python 3.4+! If you must use Python 2, please follow the [BiblioPixel v2 install instructions](https://github.com/ManiacalLabs/BiblioPixel2/wiki/Installation)**
 
-**IMPORTANT: You MUST have pyserial 2.7 in order to communicate with the AllPixel. Install using "sudo pip install pyserial --upgrade". (sudo not needed on Windows)**
+**IMPORTANT: You MUST have pyserial 3.0+ in order to communicate with the AllPixel. Install using "sudo pip install pyserial --upgrade". (sudo not needed on Windows)**
 
 **IMPORTANT: You must either install the 300 Ohm resistors or short the jumper pads at R6 and R7 for the AllPixel to communicate with the LEDs!**
 
@@ -25,30 +25,29 @@ The AllPixel has been designed in conjunction with the [BiblioPixel](https://git
 * LPD1886
 * P9813
 
-Download this code [here](https://raw.githubusercontent.com/wiki/ManiacalLabs/AllPixel/examples/AllPixelStripTest.py) (right-click and save as).
 ```python
 import bibliopixel
-#causes frame timing information to be output
+# causes frame timing information to be output
 bibliopixel.log.setLogLevel(bibliopixel.log.DEBUG)
 
-#Load driver for the AllPixel
-from bibliopixel.drivers.serial_driver import *
-#set number of pixels & LED type here 
-driver = DriverSerial(num = 10, type = LEDTYPE.WS2812B)
+# Load driver for the AllPixel
+from bibliopixel.drivers.serial import *
+# set number of pixels & LED type here
+driver = Serial(num = 10, type = LEDTYPE.WS2812B)
 
-#load the LEDStrip class
-from bibliopixel.led import *
-led = LEDStrip(driver)
+# load the LEDStrip class
+from bibliopixel.layout import *
+led = Strip(driver)
 
-#load channel test animation
+# load channel test animation
 from bibliopixel.animation import StripChannelTest
 anim = StripChannelTest(led)
 
 try:
-	#run the animation
+    # run the animation
     anim.run()
 except KeyboardInterrupt:
-	#Ctrl+C will exit the animation and turn the LEDs offs
+    # Ctrl+C will exit the animation and turn the LEDs offs
     led.all_off()
     led.update()
 ```
@@ -70,7 +69,7 @@ No matter how many LEDs you configured above, you will only see the first 10 lig
 If the RGB ordering is correct, the pattern should start with 1 Red, 2 Green, and 3 Blue LEDs. If you see different colors, the count of each color tells you the position for that color in the channel order. So, for example, if you see 2 Blue, and 1 Red, and 3 Green LEDs then the channel order should be RBG (Red, Blue, Green) and the driver should be configured as such:
 
 ```python
-driver = DriverSerial(num = 10, type = LEDTYPE.WS2812B, c_order = ChannelOrder.RBG)
+driver = Serial(num = 10, type = LEDTYPE.WS2812B, c_order = ChannelOrder.RBG)
 ```
 
 For more details on controlling strips of LEDs, check out the [LEDStrip documentation](https://github.com/ManiacalLabs/BiblioPixel/wiki/LEDStrip) on the [BiblioPixel Wiki](https://github.com/ManiacalLabs/BiblioPixel/wiki).
