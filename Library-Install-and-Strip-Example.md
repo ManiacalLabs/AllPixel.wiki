@@ -1,6 +1,6 @@
 **First: Follow the BiblioPixel [installation instructions](https://github.com/ManiacalLabs/BiblioPixel/wiki/Installation).**
 
-**pyserial is required
+#### pyserial
 `pyserial` is required. Install with `pip install pyserial --upgrade`. If you are running on a Raspberry Pi, pyserial is already installed but it's too old and owned by the OS. To upgrade, use `sudo pip install pyserial --upgrade --ignore-installed'
 
 **IMPORTANT: BiblioPixel v3 now requires Python 3.4+! If you must use Python 2, please follow the [BiblioPixel v2 install instructions](https://github.com/ManiacalLabs/BiblioPixel2/wiki/Installation)**
